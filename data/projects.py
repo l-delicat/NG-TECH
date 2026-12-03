@@ -1,4 +1,4 @@
-"""Catalogue des 5 projets réels opérationnels de Delicat Ngoma Lawrence (NGOMA Global Tech)."""
+"""Catalogue des 6 projets réels opérationnels de Delicat Ngoma Lawrence (NGOMA Global Tech)."""
 
 PROJECTS = [
     {
@@ -137,6 +137,34 @@ PROJECTS = [
         ],
         "architecture": [
             "Frontend statique ultra-rapide sans framework lourd, optimisé pour les connexions mobiles."
+        ]
+    },
+    {
+        "id": "ngoma-qr-order",
+        "number": "06",
+        "featured": False,
+        "name": "NGOMA QR Order",
+        "category": "plateformes",
+        "category_label": "Application Métier & Restauration",
+        "year": "2026",
+        "location": "Restauration · Temps réel",
+        "short_desc": "Système de commande par QR code en salle : menu mobile par table, panier temps réel, alertes de stock, facturation et génération automatique des QR codes.",
+        "image": "/static/images/projects/ngoma_qr_menu.webp",
+        "gallery": [
+            {"src": "/static/images/projects/ngoma_qr_menu.webp", "label": "Menu QR Table Client"},
+            {"src": "/static/images/projects/ngoma_qr_admin.webp", "label": "Dashboard & Commandes"},
+            {"src": "/static/images/projects/ngoma_qr_tables.webp", "label": "Tables & QR Codes"}
+        ],
+        "stack": ["Python", "Flask", "MySQL", "QRCode PIL", "JavaScript"],
+        "context": "Application web complète conçue pour bars, snacks et restaurants : chaque table dispose de son QR code dédié pour consulter la carte sur smartphone et commander sans attente, pendant que l'équipe gère commandes, stocks, facturation et rôles.",
+        "highlights": [
+            "Menu client par table accessible via scan QR avec panier interactif en FCFA et disponibilité stock en direct.",
+            "Dashboard gestionnaire temps réel : chiffre d'affaires, statuts de commande (Nouvelle, Préparation, Prête, Servie) et alertes sonores.",
+            "Gestion des boissons, plats, factures imprimables, mouvements d'inventaire avec seuils critiques et génération automatique de QR codes."
+        ],
+        "architecture": [
+            "Backend Python Flask organisé en modules spécialisés (auth, menu, tables, plats, facturation) avec gestion des rôles et mots de passe hachés.",
+            "Base de données MySQL relationnelle (commandes, détails, mouvements de stock, factures, tables, notifications) et génération QR haute correction."
         ]
     }
 ]

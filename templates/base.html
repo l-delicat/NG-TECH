@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <!-- CSS modulaires répartis par responsabilité -->
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=20261203e" />
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/layout.css') }}?v=20261203e" />
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}?v=20261203e" />
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}?v=20261203e" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=20261203f" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/layout.css') }}?v=20261203f" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}?v=20261203f" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}?v=20261203f" />
   <script>
     (function () {
       const saved = localStorage.getItem("ngoma_theme");
@@ -38,10 +38,18 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--ink);">{{ brand.founder }}</strong> · {{ brand.name }}
+      <div class="footer-brand">
+        <strong>NG <em style="font-style:normal; color:var(--gold);">TECH</em></strong>
+        <span>{{ brand.founder }} · {{ brand.name }}</span>
       </div>
-      <div class="mono" style="font-size:0.76rem;">
+      <nav class="footer-nav" aria-label="Navigation pied de page">
+        <a href="#projets">Réalisations</a>
+        <a href="#apropos">À propos</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#simulateur">Votre projet</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="mono footer-meta">
         {{ brand.location }} · {{ brand.whatsapp_display }}
       </div>
     </div>
@@ -87,7 +95,7 @@
       }
     };
   </script>
-  <script src="{{ url_for('static', filename='js/starfield.js') }}?v=20261203e" defer></script>
+  <script src="{{ url_for('static', filename='js/starfield.js') }}?v=20261203f" defer></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>

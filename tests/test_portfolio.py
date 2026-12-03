@@ -28,7 +28,7 @@ class ModularPortfolioTestCase(unittest.TestCase):
         self.assertIn("AI-Assisted Full Stack Developer", html)
         self.assertIn("+221 77 464 40 88", html)
         self.assertIn("wa.me/221774644088", html)
-        for proj in ["DeliPay", "NG Shop", "NG-Stream", "NG-Jobs", "Dakar Shop"]:
+        for proj in ["DeliPay", "NG Shop", "NG-Stream", "NG-Jobs", "Dakar Shop", "NGOMA QR Order"]:
             self.assertIn(proj, html)
         # Vérifier la présence du logo NG TECH Version A, des modules futuristes et OpenGraph
         self.assertIn("NG <em", html)

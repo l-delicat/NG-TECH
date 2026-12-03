@@ -243,8 +243,12 @@
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.07);
   transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease;
+}
+
+[data-theme="light"] .surface-card {
+  box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(255, 255, 255, 0.75);
 }
 
 .surface-card::before {
@@ -291,10 +295,26 @@
 }
 
 .hero-portrait-frame {
+  position: relative;
   border-radius: 14px;
   overflow: hidden;
   border: 1px solid var(--border);
   background: #090b12;
+}
+
+.hero-portrait-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+  background:
+    linear-gradient(180deg, rgba(9, 11, 18, 0.06) 0%, rgba(9, 11, 18, 0) 35%, rgba(9, 11, 18, 0.24) 100%),
+    radial-gradient(circle at 50% 42%, transparent 56%, rgba(9, 11, 18, 0.34) 100%);
+}
+
+[data-theme="light"] .hero-portrait-frame::after {
+  background: linear-gradient(180deg, transparent 58%, rgba(15, 23, 42, 0.14) 100%);
 }
 
 .hero-portrait-frame img {
@@ -505,6 +525,8 @@
   padding: 15px 0;
   overflow: hidden;
   background: var(--bg-elevated);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
 }
 
 .marquee-track {
@@ -1107,6 +1129,7 @@
 .drawer-close {
   width: 36px; height: 36px; border-radius: 9px; border: 1px solid var(--border-strong);
   background: var(--bg-card); color: var(--ink); font-size: 1.2rem; cursor: pointer;
+  display: inline-grid; place-items: center; padding: 0;
 }
 .drawer-body { padding: 24px 26px 34px; display: grid; gap: 18px; }
 .drawer-img-wrap { border-radius: 13px; overflow: hidden; border: 1px solid var(--border-strong); background: var(--bg-elevated); }
@@ -1214,6 +1237,7 @@
 .drawer-img-wrap { position: relative; cursor: zoom-in; }
 .drawer-zoom-btn {
   position: absolute; right: 12px; bottom: 12px;
+  display: inline-flex; align-items: center; gap: 6px;
   padding: 6px 12px; border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.22);
   background: rgba(9, 11, 17, 0.84);
@@ -1245,6 +1269,7 @@
   width: 42px; height: 42px; border-radius: 50%;
   border: 1px solid var(--border-strong); background: rgba(20, 24, 36, 0.9);
   color: #f8fafc; font-size: 1.4rem; cursor: pointer;
+  display: inline-grid; place-items: center; padding: 0;
 }
 
 /* ==========================================================================
@@ -1409,6 +1434,9 @@
 }
 
 .showcase-url {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font-size: 0.72rem;
   color: var(--ink-muted);
   padding: 4px 12px;
@@ -1420,6 +1448,19 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.showcase-url .status-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+#showcaseUrl {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .showcase-zoom-btn {
@@ -1553,6 +1594,7 @@
 
 @media (max-width: 600px) {
   .nav-cta { display: none; }
+  .status-pill { font-size: 0.68rem; padding: 5px 12px; gap: 7px; max-width: 100%; }
   .btn { min-height: 44px; padding: 11px 16px; font-size: 0.88rem; white-space: normal; text-align: center; max-width: 100%; }
   .btn-sm { min-height: 40px; padding: 9px 14px; font-size: 0.82rem; }
   .hero h1 { font-size: clamp(1.85rem, 8vw, 2.3rem); }
@@ -1560,7 +1602,9 @@
   .hero-actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 9px; }
   .hero-actions .btn { width: 100%; min-height: 44px; padding: 10px 12px; font-size: 0.84rem; white-space: normal; }
   .hero-actions .btn:first-child { grid-column: span 2; }
-  .hero-stats { gap: 16px 22px; }
+  .hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 8px; padding-top: 16px; }
+  .hero-stat strong { font-size: 0.92rem; line-height: 1.2; }
+  .hero-stat > span { display: block; margin-top: 3px; font-size: 0.69rem; line-height: 1.32; }
   .hero-portrait-card { padding: 9px; gap: 9px; }
   .hero-portrait-meta { padding: 9px 11px; }
   .hero-portrait-meta strong { font-size: 0.96rem; }
@@ -1578,6 +1622,7 @@
   .studio-row-arrow { width: 32px; height: 32px; }
   .showcase-dots { display: none; }
   .showcase-bar { padding: 10px 12px; }
+  .showcase-url { flex: 1 1 150px; }
   .showcase-zoom-btn { min-height: 34px; padding: 6px 12px; font-size: 0.71rem; }
   .showcase-screens {
     position: static;

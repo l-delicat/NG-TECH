@@ -5,13 +5,18 @@
         <span id="drawerMeta" class="mono" style="font-size:0.71rem; color:var(--gold);">PROJET</span>
         <h3 id="drawerTitle" style="margin:3px 0 0; font-size:1.38rem;">Projet</h3>
       </div>
-      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Fermer">×</button>
+      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Fermer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
     </div>
 
     <div class="drawer-body">
       <div class="drawer-img-wrap" id="drawerImgWrap">
         <img id="drawerImg" class="drawer-img" src="" alt="" />
-        <button id="drawerZoomBtn" type="button" class="drawer-zoom-btn" title="Voir en plein écran" aria-label="Voir la capture en plein écran">Plein écran ⤢</button>
+        <button id="drawerZoomBtn" type="button" class="drawer-zoom-btn" title="Voir en plein écran" aria-label="Voir la capture en plein écran">
+          <span>Plein écran</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+        </button>
       </div>
 
       <div id="drawerGalleryBar" class="gallery-thumbs"></div>
@@ -32,7 +37,10 @@
       </div>
 
       <div style="padding-top:16px; border-top:1px solid var(--border); display:flex; gap:10px; flex-wrap:wrap;">
-        <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="flex:1;">Discuter d'un projet similaire sur WhatsApp →</a>
+        <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="flex:1;">
+          <span>Discuter d'un projet similaire sur WhatsApp</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
       </div>
     </div>
   </div>
@@ -40,7 +48,9 @@
 
 <!-- MAJ Futuriste : Lightbox Plein Écran HD pour inspecter les captures réelles -->
 <div id="lightboxModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Aperçu plein écran">
-  <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Fermer le plein écran">×</button>
+  <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Fermer le plein écran">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
   <figure class="lightbox-figure">
     <img id="lightboxImg" src="" alt="" />
     <figcaption id="lightboxCaption" class="mono"></figcaption>

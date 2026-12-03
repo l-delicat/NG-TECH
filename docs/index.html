@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <!-- CSS modulaires répartis par responsabilité -->
-  <link rel="stylesheet" href="./static/css/tokens.css?v=20261203e" />
-  <link rel="stylesheet" href="./static/css/layout.css?v=20261203e" />
-  <link rel="stylesheet" href="./static/css/components.css?v=20261203e" />
-  <link rel="stylesheet" href="./static/css/animations.css?v=20261203e" />
+  <link rel="stylesheet" href="./static/css/tokens.css?v=20261203f" />
+  <link rel="stylesheet" href="./static/css/layout.css?v=20261203f" />
+  <link rel="stylesheet" href="./static/css/components.css?v=20261203f" />
+  <link rel="stylesheet" href="./static/css/animations.css?v=20261203f" />
   <script>
     (function () {
       const saved = localStorage.getItem("ngoma_theme");
@@ -86,7 +86,8 @@
 
       <a href="#contact" class="nav-cta">
         <span class="nav-cta-dot" aria-hidden="true"></span>
-        <span>Parlons-en ↗</span>
+        <span>Parlons-en</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
       </a>
 
       <button
@@ -113,7 +114,10 @@
       <a href="#expertise" class="mobile-nav-link"><span>03 · Expertise</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></a>
       <a href="#simulateur" class="mobile-nav-link"><span>04 · Votre projet</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg></a>
     </nav>
-    <a href="#contact" class="btn btn-gold mobile-nav-cta">Parlons de votre projet →</a>
+    <a href="#contact" class="btn btn-gold mobile-nav-cta">
+      <span>Parlons de votre projet</span>
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </a>
   </div>
 </div>
   
@@ -128,7 +132,7 @@
     <div>
       <div class="status-pill">
         <span class="status-dot"></span>
-        <span>Disponible · Dakar (Sénégal) · Libreville (Gabon)</span>
+        <span>Disponible · Dakar &amp; Libreville</span>
       </div>
 
       <h1>
@@ -146,7 +150,10 @@
 
       <div class="hero-actions">
         <a href="#projets" class="btn btn-primary">Voir mes réalisations</a>
-        <a href="#simulateur" class="btn btn-gold">Définir mon projet →</a>
+        <a href="#simulateur" class="btn btn-gold">
+          <span>Définir mon projet</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
         <a
           href="https://wa.me/221774644088?text=Bonjour%20NGOMA%20Global%20Tech%20(M.%20Delicat%20Ngoma%20Lawrence)%2C%0A%0AJe%20souhaite%20%C3%A9changer%20avec%20vous%20concernant%20la%20conception%20et%20la%20r%C3%A9alisation%20d%27un%20projet%20web%20(site%20web%2C%20boutique%20en%20ligne%20ou%20application%20sur%20mesure).%0A%0APourriez-vous%20m%27indiquer%20vos%20disponibilit%C3%A9s%20et%20modalit%C3%A9s%20d%27accompagnement%20%3F%0A%0ACordialement."
           target="_blank"
@@ -232,7 +239,7 @@
           <button type="button" class="sliding-tab" data-filter="fintech">Fintech</button>
           <button type="button" class="sliding-tab" data-filter="ecommerce">E-commerce</button>
           <button type="button" class="sliding-tab" data-filter="streaming">Streaming</button>
-          <button type="button" class="sliding-tab" data-filter="plateformes">Emploi</button>
+          <button type="button" class="sliding-tab" data-filter="plateformes">Plateformes</button>
         </div>
       </div>
     </div>
@@ -342,6 +349,26 @@
           </span>
         </button>
         
+        <button
+          type="button"
+          class="studio-row "
+          data-category="plateformes"
+          data-project-id="ngoma-qr-order"
+          aria-selected="false"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>NGOMA QR Order</h3>
+              <span class="studio-row-year mono">2026</span>
+            </div>
+            <div class="studio-row-meta">Application Métier &amp; Restauration · Restauration · Temps réel</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="ngoma-qr-order" title="Ouvrir l'étude de cas" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </span>
+        </button>
+        
       </div>
 
       <!-- Colonne droite : Grande vitrine unique haute définition -->
@@ -350,7 +377,10 @@
           <div class="showcase-dots" aria-hidden="true">
             <span></span><span></span><span></span>
           </div>
-          <div class="showcase-url mono" id="showcaseUrl">ng-tech.app / delipay</div>
+          <div class="showcase-url mono">
+            <span class="status-dot" style="width:6px;height:6px;flex-shrink:0;" aria-hidden="true"></span>
+            <span id="showcaseUrl">ng-tech.app / delipay</span>
+          </div>
           <button type="button" class="showcase-zoom-btn" id="showcaseZoomBtn" title="Voir en plein écran" aria-label="Voir en plein écran">
             <span>Plein écran</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
@@ -387,7 +417,8 @@
               
             </div>
             <button type="button" class="btn btn-gold btn-sm" id="showcaseOpenBtn" data-open-project="delipay">
-              Étude de cas ↗
+              <span>Étude de cas</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
             </button>
           </div>
         </div>
@@ -455,7 +486,10 @@
             <li>Design fluide sur ordinateur &amp; smartphone</li>
             <li>Mise en ligne, domaine &amp; suivi complet</li>
           </ul>
-          <a href="#contact" class="btn btn-gold btn-sm" style="margin-top:16px; width:100%;">Discuter de votre projet →</a>
+          <a href="#contact" class="btn btn-gold btn-sm" style="margin-top:16px; width:100%;">
+            <span>Discuter de votre projet</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
         </aside>
       </div>
     </div>
@@ -591,7 +625,7 @@
       <div>
         <span class="eyebrow">03 · Cadrage de Projet Web</span>
         <h2>Définissez votre projet web en quelques clics</h2>
-        <p class="section-sub">Sélectionnez le type de plateforme web et les fonctionnalités souhaitées. Chaque projet étant unique, nous n'affichons pas de tarif fixe : contactez-nous pour plus d'informations et une proposition sur mesure.</p>
+        <p class="section-sub">Sélectionnez le type de plateforme et vos options pour obtenir un chiffrage personnalisé sur mesure.</p>
       </div>
     </div>
 
@@ -654,10 +688,12 @@
 
           <div style="display:grid; gap:8px;">
             <a id="estWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;">
-              Nous contacter sur WhatsApp →
+              <span>Nous contacter sur WhatsApp</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </a>
             <a href="#contact" class="btn btn-ghost btn-sm" style="width:100%;">
-              Ou envoyer un message via le formulaire ↓
+              <span>Ou envoyer via le formulaire</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
             </a>
             <div class="mono" style="font-size:0.7rem; color:var(--ink-muted); text-align:center; margin-top:2px;">
               Réponse rapide · Premier échange offert
@@ -687,7 +723,10 @@
               class="contact-link-row"
             >
               <span>WhatsApp · <strong>+221 77 464 40 88</strong></span>
-              <span class="mono" style="color:var(--gold);">Ouvrir ↗</span>
+              <span class="mono" style="color:var(--gold);display:inline-flex;align-items:center;gap:5px;">
+                <span>Ouvrir</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+              </span>
             </a>
 
             <button type="button" id="copyPhoneBtn" class="contact-link-row" style="width:100%; cursor:pointer; font-family:inherit; color:var(--ink);">
@@ -731,7 +770,10 @@
 
           <div id="leadSuccess" style="display:none; margin-top:14px; padding:14px 16px; border-radius:12px; background:var(--emerald-soft); border:1px solid rgba(16,185,129,0.3);">
             <div style="font-weight:700; color:var(--emerald); margin-bottom:8px;">Message bien enregistré.</div>
-            <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ouvrir WhatsApp avec votre message →</a>
+            <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <span>Ouvrir WhatsApp avec votre message</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
           </div>
         </div>
       </div>
@@ -743,10 +785,18 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--ink);">Delicat Ngoma Lawrence</strong> · NGOMA Global Tech
+      <div class="footer-brand">
+        <strong>NG <em style="font-style:normal; color:var(--gold);">TECH</em></strong>
+        <span>Delicat Ngoma Lawrence · NGOMA Global Tech</span>
       </div>
-      <div class="mono" style="font-size:0.76rem;">
+      <nav class="footer-nav" aria-label="Navigation pied de page">
+        <a href="#projets">Réalisations</a>
+        <a href="#apropos">À propos</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#simulateur">Votre projet</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="mono footer-meta">
         Dakar (Sénégal) · Libreville (Gabon) · +221 77 464 40 88
       </div>
     </div>
@@ -759,13 +809,18 @@
         <span id="drawerMeta" class="mono" style="font-size:0.71rem; color:var(--gold);">PROJET</span>
         <h3 id="drawerTitle" style="margin:3px 0 0; font-size:1.38rem;">Projet</h3>
       </div>
-      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Fermer">×</button>
+      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Fermer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
     </div>
 
     <div class="drawer-body">
       <div class="drawer-img-wrap" id="drawerImgWrap">
         <img id="drawerImg" class="drawer-img" src="" alt="" />
-        <button id="drawerZoomBtn" type="button" class="drawer-zoom-btn" title="Voir en plein écran" aria-label="Voir la capture en plein écran">Plein écran ⤢</button>
+        <button id="drawerZoomBtn" type="button" class="drawer-zoom-btn" title="Voir en plein écran" aria-label="Voir la capture en plein écran">
+          <span>Plein écran</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+        </button>
       </div>
 
       <div id="drawerGalleryBar" class="gallery-thumbs"></div>
@@ -786,7 +841,10 @@
       </div>
 
       <div style="padding-top:16px; border-top:1px solid var(--border); display:flex; gap:10px; flex-wrap:wrap;">
-        <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="flex:1;">Discuter d'un projet similaire sur WhatsApp →</a>
+        <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="flex:1;">
+          <span>Discuter d'un projet similaire sur WhatsApp</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
       </div>
     </div>
   </div>
@@ -794,7 +852,9 @@
 
 <!-- MAJ Futuriste : Lightbox Plein Écran HD pour inspecter les captures réelles -->
 <div id="lightboxModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Aperçu plein écran">
-  <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Fermer le plein écran">×</button>
+  <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Fermer le plein écran">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
   <figure class="lightbox-figure">
     <img id="lightboxImg" src="" alt="" />
     <figcaption id="lightboxCaption" class="mono"></figcaption>
@@ -848,14 +908,14 @@
       }
     };
   </script>
-  <script src="./static/js/starfield.js?v=20261203e" defer></script>
+  <script src="./static/js/starfield.js?v=20261203f" defer></script>
   
 <script>
-  window.REAL_PROJECTS = [{"architecture": ["Backend HTTP Fastify 5 avec rate-limiting, authentification Bearer/Cookies et webhooks HMAC-SHA256.", "Persistance SQLite ACID en mode WAL (comptes, sessions, b\u00e9n\u00e9ficiaires, transferts, cartes).", "Conteneurisation compl\u00e8te Docker \u0026 docker-compose pr\u00eate pour serveur VPS."], "category": "fintech", "category_label": "Fintech \u00b7 Plateforme Web \u0026 API", "context": "Plateforme financi\u00e8re web et backend API con\u00e7ue pour simplifier les paiements num\u00e9riques et les achats internationaux en FCFA : d\u00e9p\u00f4ts et retraits Mobile Money, envois instantan\u00e9s entre utilisateurs @DeliTag et gestion de cartes virtuelles Visa/Mastercard.", "featured": false, "gallery": [{"label": "Interface Web \u0026 Cartes Visa", "src": "./static/images/projects/delipay_home.webp"}], "highlights": ["Compte num\u00e9rique FCFA reli\u00e9 aux r\u00e9seaux Airtel Money et Moov Money (d\u00e9p\u00f4ts et retraits automatis\u00e9s).", "Envois instantan\u00e9s \u00e0 0 FCFA entre @DeliTag avec validation s\u00e9curis\u00e9e par code PIN.", "Cartes virtuelles Visa \u0026 Mastercard en FCFA (recharge, gel, plafonds et suivi d\u0027op\u00e9rations).", "Interface Web responsive et PWA connect\u00e9e en temps r\u00e9el \u00e0 l\u0027API financi\u00e8re."], "id": "delipay", "image": "./static/images/projects/delipay_home.webp", "location": "Gabon \u00b7 Afrique", "name": "DeliPay", "number": "01", "short_desc": "Plateforme financi\u00e8re en FCFA : compte reli\u00e9 \u00e0 Airtel Money \u0026 Moov Money, transferts @DeliTag \u00e0 0 FCFA et gestion de cartes virtuelles Visa \u0026 Mastercard.", "stack": ["Node.js / Fastify 5", "SQLite WAL", "Web App \u0026 API", "API SasPay v1", "Docker"], "year": "2026"}, {"architecture": ["Application Factory Flask modulaire (models, routes, utils, migrations Flask-Migrate, tests Pytest).", "Architecture multi-tenant SQLAlchemy + d\u00e9ploiement production Docker Compose \u0026 reverse proxy Nginx."], "category": "ecommerce", "category_label": "SaaS E-commerce Multi-Boutiques", "context": "Plateforme SaaS multi-tenant compl\u00e8te permettant aux commer\u00e7ants de lancer leur boutique en ligne avec onboarding guid\u00e9, paiements int\u00e9gr\u00e9s, suivi des livraisons et tableau de bord analytique.", "featured": false, "gallery": [{"label": "Portail NG Shop", "src": "./static/images/projects/ngoma_shop_home.webp"}, {"label": "Boutique D\u00e9mo Libreville", "src": "./static/images/projects/ngoma_shop_demo.webp"}], "highlights": ["Cr\u00e9ation de boutique personnalis\u00e9e (logo, couleurs, catalogue, variantes produits et zones de livraison).", "Int\u00e9grations paiements en ligne (JoonaPay, Paystack, Stripe), partage WhatsApp et SMS Twilio.", "Authentification renforc\u00e9e avec Google OAuth, double authentification (2FA) et gestion des r\u00f4les.", "Dashboard marchand avec graphiques, exports PDF/Excel et plans d\u0027abonnement (Free, Starter, Pro)."], "id": "ng-shop", "image": "./static/images/projects/ngoma_shop_home.webp", "location": "Gabon \u0026 Afrique Centrale", "name": "NG Shop", "number": "02", "short_desc": "Infrastructure e-commerce qui transforme les discussions WhatsApp en commandes structur\u00e9es : boutique en 5 min, gestion des stocks, bons coursiers GPS et paiements.", "stack": ["Python", "Flask", "SQLAlchemy", "MySQL", "Docker \u0026 Nginx"], "year": "2026"}, {"architecture": ["Backend Python Flask organis\u00e9 en Blueprints sp\u00e9cialis\u00e9s (movies, series, watch, profiles, party, admin).", "Base de donn\u00e9es MySQL et syst\u00e8me de cache SWR pour acc\u00e9l\u00e9rer le chargement du catalogue."], "category": "streaming", "category_label": "Plateforme Streaming PWA", "context": "Plateforme de streaming web installable (PWA) structur\u00e9e par univers (Films, S\u00e9ries, Anime, Jeunesse) avec reprise de lecture, Watch Party et gestion de catalogue automatis\u00e9e.", "featured": false, "gallery": [{"label": "Accueil \u0026 Catalogue 4K", "src": "./static/images/projects/ng_stream_home.webp"}], "highlights": ["Navigation fluide par cat\u00e9gories (Films, S\u00e9ries, Anime, Jeunesse), recherche et liste de favoris.", "Application Web Progressive (PWA) installable sur ordinateur et smartphone.", "Gestion multi-profils, suivi de progression et module Watch Party.", "Dashboard administrateur complet avec enrichissement automatique des fiches via l\u0027API TMDB."], "id": "ng-stream", "image": "./static/images/projects/ng_stream_home.webp", "location": "Application Web (PWA)", "name": "NG-Stream", "number": "03", "short_desc": "Plateforme de streaming multi-catalogues (Films, S\u00e9ries, Anime, Jeunesse) avec lecteur HD/4K, installation PWA, profils utilisateurs et import TMDB.", "stack": ["Python", "Flask", "MySQL", "PWA", "API TMDB"], "year": "2026"}, {"architecture": ["Backend Flask + SQLAlchemy + Flask-Login + protection CSRF Flask-WTF.", "Base relationnelle MySQL et interface responsive con\u00e7ue avec Tailwind CSS."], "category": "plateformes", "category_label": "Emploi \u0026 Services", "context": "Plateforme con\u00e7ue pour connecter directement recruteurs, particuliers, candidats et artisans qualifi\u00e9s dans les 9 provinces du Gabon sans interm\u00e9diaire.", "featured": false, "gallery": [{"label": "Accueil \u00b7 9 Provinces", "src": "./static/images/projects/ng_jobs_home.webp"}, {"label": "Offres d\u0027emploi", "src": "./static/images/projects/ng_jobs_catalog.webp"}, {"label": "Annuaire Services", "src": "./static/images/projects/ng_jobs_services.webp"}], "highlights": ["Double annuaire : offres d\u0027emploi (Entreprises \u0026 Particuliers) et services locaux par cat\u00e9gorie.", "Filtrage multicrit\u00e8res par m\u00e9tier, contrat (CDI, CDD, Stage), province et quartier.", "Contact direct en un clic via WhatsApp ou appel t\u00e9l\u00e9phonique + gestion des favoris.", "Espace membre complet et back-office d\u0027administration pour la mod\u00e9ration."], "id": "ng-jobs", "image": "./static/images/projects/ng_jobs_home.webp", "location": "9 Provinces du Gabon", "name": "NG-Jobs", "number": "04", "short_desc": "Portail d\u0027offres d\u0027emploi et d\u0027annuaire de services couvrant les 9 provinces du Gabon avec mise en relation directe WhatsApp et t\u00e9l\u00e9phone.", "stack": ["Python", "Flask", "SQLAlchemy", "MySQL", "Tailwind CSS"], "year": "2025"}, {"architecture": ["Frontend statique ultra-rapide sans framework lourd, optimis\u00e9 pour les connexions mobiles."], "category": "ecommerce", "category_label": "Site E-commerce", "context": "Site e-commerce rapide et mobile-first permettant aux clients \u00e0 Dakar de trouver leur maillot, choisir leur taille et valider la commande en quelques secondes sur WhatsApp.", "featured": false, "gallery": [{"label": "Catalogue Clubs", "src": "./static/images/projects/dakar_shop_catalog.webp"}, {"label": "Page d\u0027accueil", "src": "./static/images/projects/dakar_shop_home.webp"}], "highlights": ["Filtrage en direct par club en JavaScript sans rechargement de page.", "Fiches produits d\u00e9taill\u00e9es avec s\u00e9lection de taille et badges de stock.", "G\u00e9n\u00e9ration automatique du message WhatsApp pr\u00e9-rempli pour livraison locale."], "id": "dakar-shop", "image": "./static/images/projects/dakar_shop_catalog.webp", "location": "Dakar, S\u00e9n\u00e9gal", "name": "Dakar Shop", "number": "05", "short_desc": "Boutique en ligne l\u00e9g\u00e8re d\u00e9di\u00e9e aux maillots de football \u00e0 Dakar : recherche instantan\u00e9e par club, fiches produits et commande rapide via WhatsApp.", "stack": ["HTML5", "CSS3", "JavaScript Vanilla", "WhatsApp Checkout"], "year": "2026"}];
+  window.REAL_PROJECTS = [{"architecture": ["Backend HTTP Fastify 5 avec rate-limiting, authentification Bearer/Cookies et webhooks HMAC-SHA256.", "Persistance SQLite ACID en mode WAL (comptes, sessions, b\u00e9n\u00e9ficiaires, transferts, cartes).", "Conteneurisation compl\u00e8te Docker \u0026 docker-compose pr\u00eate pour serveur VPS."], "category": "fintech", "category_label": "Fintech \u00b7 Plateforme Web \u0026 API", "context": "Plateforme financi\u00e8re web et backend API con\u00e7ue pour simplifier les paiements num\u00e9riques et les achats internationaux en FCFA : d\u00e9p\u00f4ts et retraits Mobile Money, envois instantan\u00e9s entre utilisateurs @DeliTag et gestion de cartes virtuelles Visa/Mastercard.", "featured": false, "gallery": [{"label": "Interface Web \u0026 Cartes Visa", "src": "./static/images/projects/delipay_home.webp"}], "highlights": ["Compte num\u00e9rique FCFA reli\u00e9 aux r\u00e9seaux Airtel Money et Moov Money (d\u00e9p\u00f4ts et retraits automatis\u00e9s).", "Envois instantan\u00e9s \u00e0 0 FCFA entre @DeliTag avec validation s\u00e9curis\u00e9e par code PIN.", "Cartes virtuelles Visa \u0026 Mastercard en FCFA (recharge, gel, plafonds et suivi d\u0027op\u00e9rations).", "Interface Web responsive et PWA connect\u00e9e en temps r\u00e9el \u00e0 l\u0027API financi\u00e8re."], "id": "delipay", "image": "./static/images/projects/delipay_home.webp", "location": "Gabon \u00b7 Afrique", "name": "DeliPay", "number": "01", "short_desc": "Plateforme financi\u00e8re en FCFA : compte reli\u00e9 \u00e0 Airtel Money \u0026 Moov Money, transferts @DeliTag \u00e0 0 FCFA et gestion de cartes virtuelles Visa \u0026 Mastercard.", "stack": ["Node.js / Fastify 5", "SQLite WAL", "Web App \u0026 API", "API SasPay v1", "Docker"], "year": "2026"}, {"architecture": ["Application Factory Flask modulaire (models, routes, utils, migrations Flask-Migrate, tests Pytest).", "Architecture multi-tenant SQLAlchemy + d\u00e9ploiement production Docker Compose \u0026 reverse proxy Nginx."], "category": "ecommerce", "category_label": "SaaS E-commerce Multi-Boutiques", "context": "Plateforme SaaS multi-tenant compl\u00e8te permettant aux commer\u00e7ants de lancer leur boutique en ligne avec onboarding guid\u00e9, paiements int\u00e9gr\u00e9s, suivi des livraisons et tableau de bord analytique.", "featured": false, "gallery": [{"label": "Portail NG Shop", "src": "./static/images/projects/ngoma_shop_home.webp"}, {"label": "Boutique D\u00e9mo Libreville", "src": "./static/images/projects/ngoma_shop_demo.webp"}], "highlights": ["Cr\u00e9ation de boutique personnalis\u00e9e (logo, couleurs, catalogue, variantes produits et zones de livraison).", "Int\u00e9grations paiements en ligne (JoonaPay, Paystack, Stripe), partage WhatsApp et SMS Twilio.", "Authentification renforc\u00e9e avec Google OAuth, double authentification (2FA) et gestion des r\u00f4les.", "Dashboard marchand avec graphiques, exports PDF/Excel et plans d\u0027abonnement (Free, Starter, Pro)."], "id": "ng-shop", "image": "./static/images/projects/ngoma_shop_home.webp", "location": "Gabon \u0026 Afrique Centrale", "name": "NG Shop", "number": "02", "short_desc": "Infrastructure e-commerce qui transforme les discussions WhatsApp en commandes structur\u00e9es : boutique en 5 min, gestion des stocks, bons coursiers GPS et paiements.", "stack": ["Python", "Flask", "SQLAlchemy", "MySQL", "Docker \u0026 Nginx"], "year": "2026"}, {"architecture": ["Backend Python Flask organis\u00e9 en Blueprints sp\u00e9cialis\u00e9s (movies, series, watch, profiles, party, admin).", "Base de donn\u00e9es MySQL et syst\u00e8me de cache SWR pour acc\u00e9l\u00e9rer le chargement du catalogue."], "category": "streaming", "category_label": "Plateforme Streaming PWA", "context": "Plateforme de streaming web installable (PWA) structur\u00e9e par univers (Films, S\u00e9ries, Anime, Jeunesse) avec reprise de lecture, Watch Party et gestion de catalogue automatis\u00e9e.", "featured": false, "gallery": [{"label": "Accueil \u0026 Catalogue 4K", "src": "./static/images/projects/ng_stream_home.webp"}], "highlights": ["Navigation fluide par cat\u00e9gories (Films, S\u00e9ries, Anime, Jeunesse), recherche et liste de favoris.", "Application Web Progressive (PWA) installable sur ordinateur et smartphone.", "Gestion multi-profils, suivi de progression et module Watch Party.", "Dashboard administrateur complet avec enrichissement automatique des fiches via l\u0027API TMDB."], "id": "ng-stream", "image": "./static/images/projects/ng_stream_home.webp", "location": "Application Web (PWA)", "name": "NG-Stream", "number": "03", "short_desc": "Plateforme de streaming multi-catalogues (Films, S\u00e9ries, Anime, Jeunesse) avec lecteur HD/4K, installation PWA, profils utilisateurs et import TMDB.", "stack": ["Python", "Flask", "MySQL", "PWA", "API TMDB"], "year": "2026"}, {"architecture": ["Backend Flask + SQLAlchemy + Flask-Login + protection CSRF Flask-WTF.", "Base relationnelle MySQL et interface responsive con\u00e7ue avec Tailwind CSS."], "category": "plateformes", "category_label": "Emploi \u0026 Services", "context": "Plateforme con\u00e7ue pour connecter directement recruteurs, particuliers, candidats et artisans qualifi\u00e9s dans les 9 provinces du Gabon sans interm\u00e9diaire.", "featured": false, "gallery": [{"label": "Accueil \u00b7 9 Provinces", "src": "./static/images/projects/ng_jobs_home.webp"}, {"label": "Offres d\u0027emploi", "src": "./static/images/projects/ng_jobs_catalog.webp"}, {"label": "Annuaire Services", "src": "./static/images/projects/ng_jobs_services.webp"}], "highlights": ["Double annuaire : offres d\u0027emploi (Entreprises \u0026 Particuliers) et services locaux par cat\u00e9gorie.", "Filtrage multicrit\u00e8res par m\u00e9tier, contrat (CDI, CDD, Stage), province et quartier.", "Contact direct en un clic via WhatsApp ou appel t\u00e9l\u00e9phonique + gestion des favoris.", "Espace membre complet et back-office d\u0027administration pour la mod\u00e9ration."], "id": "ng-jobs", "image": "./static/images/projects/ng_jobs_home.webp", "location": "9 Provinces du Gabon", "name": "NG-Jobs", "number": "04", "short_desc": "Portail d\u0027offres d\u0027emploi et d\u0027annuaire de services couvrant les 9 provinces du Gabon avec mise en relation directe WhatsApp et t\u00e9l\u00e9phone.", "stack": ["Python", "Flask", "SQLAlchemy", "MySQL", "Tailwind CSS"], "year": "2025"}, {"architecture": ["Frontend statique ultra-rapide sans framework lourd, optimis\u00e9 pour les connexions mobiles."], "category": "ecommerce", "category_label": "Site E-commerce", "context": "Site e-commerce rapide et mobile-first permettant aux clients \u00e0 Dakar de trouver leur maillot, choisir leur taille et valider la commande en quelques secondes sur WhatsApp.", "featured": false, "gallery": [{"label": "Catalogue Clubs", "src": "./static/images/projects/dakar_shop_catalog.webp"}, {"label": "Page d\u0027accueil", "src": "./static/images/projects/dakar_shop_home.webp"}], "highlights": ["Filtrage en direct par club en JavaScript sans rechargement de page.", "Fiches produits d\u00e9taill\u00e9es avec s\u00e9lection de taille et badges de stock.", "G\u00e9n\u00e9ration automatique du message WhatsApp pr\u00e9-rempli pour livraison locale."], "id": "dakar-shop", "image": "./static/images/projects/dakar_shop_catalog.webp", "location": "Dakar, S\u00e9n\u00e9gal", "name": "Dakar Shop", "number": "05", "short_desc": "Boutique en ligne l\u00e9g\u00e8re d\u00e9di\u00e9e aux maillots de football \u00e0 Dakar : recherche instantan\u00e9e par club, fiches produits et commande rapide via WhatsApp.", "stack": ["HTML5", "CSS3", "JavaScript Vanilla", "WhatsApp Checkout"], "year": "2026"}, {"architecture": ["Backend Python Flask organis\u00e9 en modules sp\u00e9cialis\u00e9s (auth, menu, tables, plats, facturation) avec gestion des r\u00f4les et mots de passe hach\u00e9s.", "Base de donn\u00e9es MySQL relationnelle (commandes, d\u00e9tails, mouvements de stock, factures, tables, notifications) et g\u00e9n\u00e9ration QR haute correction."], "category": "plateformes", "category_label": "Application M\u00e9tier \u0026 Restauration", "context": "Application web compl\u00e8te con\u00e7ue pour bars, snacks et restaurants : chaque table dispose de son QR code d\u00e9di\u00e9 pour consulter la carte sur smartphone et commander sans attente, pendant que l\u0027\u00e9quipe g\u00e8re commandes, stocks, facturation et r\u00f4les.", "featured": false, "gallery": [{"label": "Menu QR Table Client", "src": "./static/images/projects/ngoma_qr_menu.webp"}, {"label": "Dashboard \u0026 Commandes", "src": "./static/images/projects/ngoma_qr_admin.webp"}, {"label": "Tables \u0026 QR Codes", "src": "./static/images/projects/ngoma_qr_tables.webp"}], "highlights": ["Menu client par table accessible via scan QR avec panier interactif en FCFA et disponibilit\u00e9 stock en direct.", "Dashboard gestionnaire temps r\u00e9el : chiffre d\u0027affaires, statuts de commande (Nouvelle, Pr\u00e9paration, Pr\u00eate, Servie) et alertes sonores.", "Gestion des boissons, plats, factures imprimables, mouvements d\u0027inventaire avec seuils critiques et g\u00e9n\u00e9ration automatique de QR codes."], "id": "ngoma-qr-order", "image": "./static/images/projects/ngoma_qr_menu.webp", "location": "Restauration \u00b7 Temps r\u00e9el", "name": "NGOMA QR Order", "number": "06", "short_desc": "Syst\u00e8me de commande par QR code en salle : menu mobile par table, panier temps r\u00e9el, alertes de stock, facturation et g\u00e9n\u00e9ration automatique des QR codes.", "stack": ["Python", "Flask", "MySQL", "QRCode PIL", "JavaScript"], "year": "2026"}];
 </script>
-<script src="./static/js/projects.js?v=20261203e" defer></script>
-<script src="./static/js/navigation.js?v=20261203e" defer></script>
-<script src="./static/js/interactions.js?v=20261203e" defer></script>
+<script src="./static/js/projects.js?v=20261203f" defer></script>
+<script src="./static/js/navigation.js?v=20261203f" defer></script>
+<script src="./static/js/interactions.js?v=20261203f" defer></script>
 
 </body>
 </html>

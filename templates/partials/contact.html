@@ -17,7 +17,10 @@
               class="contact-link-row"
             >
               <span>WhatsApp · <strong>{{ brand.whatsapp_display }}</strong></span>
-              <span class="mono" style="color:var(--gold);">Ouvrir ↗</span>
+              <span class="mono" style="color:var(--gold);display:inline-flex;align-items:center;gap:5px;">
+                <span>Ouvrir</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+              </span>
             </a>
 
             <button type="button" id="copyPhoneBtn" class="contact-link-row" style="width:100%; cursor:pointer; font-family:inherit; color:var(--ink);">
@@ -61,7 +64,10 @@
 
           <div id="leadSuccess" style="display:none; margin-top:14px; padding:14px 16px; border-radius:12px; background:var(--emerald-soft); border:1px solid rgba(16,185,129,0.3);">
             <div style="font-weight:700; color:var(--emerald); margin-bottom:8px;">Message bien enregistré.</div>
-            <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ouvrir WhatsApp avec votre message →</a>
+            <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <span>Ouvrir WhatsApp avec votre message</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
           </div>
         </div>
       </div>
