@@ -1,0 +1,20 @@
+# Python / Flask runtime
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Environnements & secrets locaux
+.env
+.venv/
+venv/
+ENV/
+
+# Base SQLite locale
+*.db
+portfolio.db
+
+# Système
+.DS_Store
+Thumbs.db

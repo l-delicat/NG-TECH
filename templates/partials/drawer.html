@@ -1,0 +1,48 @@
+<div id="projectDrawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+  <div class="drawer-panel">
+    <div class="drawer-head">
+      <div>
+        <span id="drawerMeta" class="mono" style="font-size:0.71rem; color:var(--gold);">PROJET</span>
+        <h3 id="drawerTitle" style="margin:3px 0 0; font-size:1.38rem;">Projet</h3>
+      </div>
+      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Fermer">×</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-img-wrap" id="drawerImgWrap">
+        <img id="drawerImg" class="drawer-img" src="" alt="" />
+        <button id="drawerZoomBtn" type="button" class="drawer-zoom-btn" title="Voir en plein écran" aria-label="Voir la capture en plein écran">Plein écran ⤢</button>
+      </div>
+
+      <div id="drawerGalleryBar" class="gallery-thumbs"></div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div id="drawerStack" class="stack-pills"></div>
+        <span id="drawerLocation" class="mono" style="font-size:0.74rem; color:var(--ink-muted);"></span>
+      </div>
+
+      <p id="drawerContext" style="margin:0; color:var(--ink-secondary); font-size:0.94rem;"></p>
+
+      <div>
+        <div class="drawer-tabs">
+          <button type="button" class="drawer-tab-btn active" data-drawer-tab="highlights">Fonctionnalités</button>
+          <button type="button" class="drawer-tab-btn" data-drawer-tab="architecture">Architecture</button>
+        </div>
+        <ul id="drawerList" class="drawer-list" style="margin-top:14px;"></ul>
+      </div>
+
+      <div style="padding-top:16px; border-top:1px solid var(--border); display:flex; gap:10px; flex-wrap:wrap;">
+        <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="flex:1;">Discuter d'un projet similaire sur WhatsApp →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAJ Futuriste : Lightbox Plein Écran HD pour inspecter les captures réelles -->
+<div id="lightboxModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Aperçu plein écran">
+  <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Fermer le plein écran">×</button>
+  <figure class="lightbox-figure">
+    <img id="lightboxImg" src="" alt="" />
+    <figcaption id="lightboxCaption" class="mono"></figcaption>
+  </figure>
+</div>

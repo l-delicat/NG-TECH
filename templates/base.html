@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}NG TECH{% endblock %}</title>
+  <meta name="description" content="NG TECH ({{ brand.name }}) — {{ brand.founder }}, {{ brand.founder_title }}. Applications web, plateformes SaaS, fintech et boutiques e-commerce sur mesure." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NG TECH — {{ brand.name }}" />
+  <meta property="og:description" content="Applications web sur mesure, plateformes SaaS, solutions fintech et boutiques e-commerce performantes. Dakar &amp; Libreville." />
+  <meta property="og:image" content="{{ url_for('static', filename='images/og_card_ng_tech.png') }}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="{{ url_for('static', filename='images/og_card_ng_tech.png') }}" />
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('main.favicon_svg') }}" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- CSS modulaires répartis par responsabilité -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/layout.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("ngoma_theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <canvas id="spaceBg" class="space-canvas" aria-hidden="true"></canvas>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  {% include "partials/navbar.html" %}
+  {% block content %}{% endblock %}
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--ink);">{{ brand.founder }}</strong> · {{ brand.name }}
+      </div>
+      <div class="mono" style="font-size:0.76rem;">
+        {{ brand.location }} · {{ brand.whatsapp_display }}
+      </div>
+    </div>
+  </footer>
+
+  {% include "partials/drawer.html" %}
+  {% include "partials/cmd_palette.html" %}
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    window.NGOMA_BRAND = {
+      name: {{ brand.name | tojson }},
+      founder: {{ brand.founder | tojson }},
+      whatsapp: {{ brand.whatsapp_number | tojson }},
+      whatsappDisplay: {{ brand.whatsapp_display | tojson }},
+      email: {{ brand.email | tojson }}
+    };
+    window.showToast = function (msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    };
+    window.syncSlidingIndicator = function (wrapEl, indicatorEl) {
+      const active = wrapEl && wrapEl.querySelector(".sliding-tab.active");
+      if (!indicatorEl || !active) return;
+      indicatorEl.style.width = active.offsetWidth + "px";
+      indicatorEl.style.height = active.offsetHeight + "px";
+      indicatorEl.style.transform = `translate3d(${active.offsetLeft}px, ${active.offsetTop}px, 0)`;
+    };
+  </script>
+  <script src="{{ url_for('static', filename='js/starfield.js') }}" defer></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

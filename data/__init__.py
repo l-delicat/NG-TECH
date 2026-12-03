@@ -1,0 +1,1 @@
+"""Données structurées du portfolio."""

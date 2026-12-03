@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NG TECH</title>
+  <meta name="description" content="NG TECH (NGOMA Global Tech) — Delicat Ngoma Lawrence, AI-Assisted Full Stack Developer. Applications web, plateformes SaaS, fintech et boutiques e-commerce sur mesure." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NG TECH — NGOMA Global Tech" />
+  <meta property="og:description" content="Applications web sur mesure, plateformes SaaS, solutions fintech et boutiques e-commerce performantes. Dakar &amp; Libreville." />
+  <meta property="og:image" content="https://l-delicat.github.io/NG-TECH/static/images/og_card_ng_tech.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://l-delicat.github.io/NG-TECH/static/images/og_card_ng_tech.png" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <!-- CSS modulaires répartis par responsabilité -->
+  <link rel="stylesheet" href="./static/css/tokens.css" />
+  <link rel="stylesheet" href="./static/css/layout.css" />
+  <link rel="stylesheet" href="./static/css/components.css" />
+  <link rel="stylesheet" href="./static/css/animations.css" />
+  <script>
+    (function () {
+      const saved = localStorage.getItem("ngoma_theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <canvas id="spaceBg" class="space-canvas" aria-hidden="true"></canvas>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+  <header id="siteHeader" class="site-header">
+  <div class="container nav-inner">
+    <a href="./" class="brand-mark" aria-label="NG TECH — NGOMA Global Tech">
+      <svg width="46" height="36" viewBox="0 0 148 116" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="navLogoMetal" x1="22" y1="22" x2="124" y2="94" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="var(--logo-top)"/>
+            <stop offset="50%" stop-color="var(--logo-mid)"/>
+            <stop offset="100%" stop-color="var(--logo-bot)"/>
+          </linearGradient>
+          <linearGradient id="navLogoOrbit" x1="12" y1="88" x2="136" y2="32" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="var(--logo-bot)"/>
+            <stop offset="48%" stop-color="var(--logo-top)"/>
+            <stop offset="82%" stop-color="var(--gold-hover)"/>
+            <stop offset="100%" stop-color="var(--gold)"/>
+          </linearGradient>
+          <mask id="navLogoMask">
+            <rect width="148" height="116" fill="white"/>
+            <path d="M10 83C19 101 58 103 97 86C128 73 142 54 134 38" stroke="black" stroke-width="12.5" stroke-linecap="round"/>
+          </mask>
+        </defs>
+        <path d="M12 78C5 63 22 41 56 28C93 14 126 19 134 36" stroke="var(--ink-muted)" stroke-opacity="0.34" stroke-width="3.6" stroke-linecap="round"/>
+        <g mask="url(#navLogoMask)">
+          <polygon points="24,89 24,27 36,27 61,67 61,27 72,27 72,89 60,89 35,49 35,89" fill="url(#navLogoMetal)"/>
+          <polygon points="118,39 118,27 91,27 80,38 80,78 91,89 118,89 118,53 98,53 98,63 107,63 107,77 95,77 91,73 91,42 95,38 118,38" fill="url(#navLogoMetal)"/>
+        </g>
+        <path d="M12 80C21 98 59 101 97 85C127 72 141 54 134 38" stroke="url(#navLogoOrbit)" stroke-width="5.2" stroke-linecap="round"/>
+        <circle cx="122" cy="24" r="5.2" fill="var(--gold)"/>
+        <circle cx="122" cy="24" r="9.2" stroke="var(--gold)" stroke-opacity="0.35" stroke-width="1.6"/>
+      </svg>
+      <div class="brand-title">
+        <strong>NG <em style="font-style:normal; color:var(--gold); letter-spacing:0.16em;">TECH</em></strong>
+        <span>NGOMA Global Tech</span>
+      </div>
+    </a>
+
+    <!-- Liens typographiques épurés avec ligne rubis glissante -->
+    <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+      <span class="nav-underline" id="navUnderline"></span>
+      <a href="#projets" class="nav-link" data-nav-section="projets">Réalisations</a>
+      <a href="#apropos" class="nav-link" data-nav-section="apropos">À propos</a>
+      <a href="#expertise" class="nav-link" data-nav-section="expertise">Expertise</a>
+      <a href="#simulateur" class="nav-link" data-nav-section="simulateur">Votre projet</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="themeToggleBtn" type="button" class="theme-toggle" title="Changer de thème (Clair / Sombre)" aria-label="Changer de thème">
+        <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+
+      <a href="#contact" class="nav-cta">
+        <span class="nav-cta-dot" aria-hidden="true"></span>
+        <span>Parlons-en ↗</span>
+      </a>
+
+      <button
+        type="button"
+        id="mobileMenuBtn"
+        class="mobile-menu-btn"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="mobileNavDrawer"
+      >
+        <svg id="iconMenuOpen" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        <svg id="iconMenuClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" style="display:none;"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div id="mobileNavDrawer" class="mobile-nav-drawer" aria-hidden="true">
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-label mono">Navigation</div>
+    <nav class="mobile-nav-links" aria-label="Navigation mobile">
+      <a href="#projets" class="mobile-nav-link"><span>01 · Réalisations</span><span>↗</span></a>
+      <a href="#apropos" class="mobile-nav-link"><span>02 · À propos</span><span>↗</span></a>
+      <a href="#expertise" class="mobile-nav-link"><span>03 · Expertise</span><span>↗</span></a>
+      <a href="#simulateur" class="mobile-nav-link"><span>04 · Votre projet</span><span>↗</span></a>
+    </nav>
+    <a href="#contact" class="btn btn-gold mobile-nav-cta">Parlons de votre projet →</a>
+  </div>
+</div>
+  
+<main>
+  <section class="hero">
+  <div class="hero-aurora" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div>
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Disponible · Dakar (Sénégal) · Libreville (Gabon)</span>
+      </div>
+
+      <h1>
+        Delicat Ngoma Lawrence
+        <span class="hero-role">AI-Assisted Full Stack Developer.</span>
+      </h1>
+
+      <p class="dynamic-line">
+        &gt; Je construis <span id="dynamicTyping">des applications web sur mesure</span><span class="typing-caret"></span>
+      </p>
+
+      <p class="hero-lead">
+        Fondateur de <strong>NGOMA Global Tech</strong>. Je conçois et déploie des applications web, plateformes SaaS, solutions fintech et boutiques en ligne taillées pour le terrain.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Voir mes réalisations</a>
+        <a href="#simulateur" class="btn btn-gold">Définir mon projet →</a>
+        <a
+          href="https://wa.me/221774644088?text=Bonjour%20Delicat%20(NGOMA%20Global%20Tech)%2C%20je%20souhaite%20discuter%20d%27un%20projet."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-ghost"
+        >
+          +221 77 464 40 88
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>Web &amp; SaaS</strong>
+          <span>Applications sur mesure</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Full-Stack Web</strong>
+          <span>Python, Node.js &amp; SQL</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Dakar &amp; Libreville</strong>
+          <span>Missions locales &amp; remote</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aperçu dynamique enrichi avec navigation flèches et badge technique live -->
+    <div class="hero-stage-box">
+      <div class="surface-card hero-stage" id="heroStageCard">
+        <div class="stage-top">
+          <span class="mono" style="font-size:0.71rem; color:var(--ink-muted);">APERÇU EN DIRECT · <span id="stageIndexLabel" style="color:var(--gold);">DELIPAY</span></span>
+          <div class="stage-controls">
+            <button id="stagePrevBtn" type="button" class="stage-nav-btn" aria-label="Projet précédent">←</button>
+            
+            <button type="button" class="stage-dot-btn active" data-stage-idx="0" aria-label="DeliPay" title="DeliPay"></button>
+            
+            <button type="button" class="stage-dot-btn " data-stage-idx="1" aria-label="NG Shop" title="NG Shop"></button>
+            
+            <button type="button" class="stage-dot-btn " data-stage-idx="2" aria-label="NG-Stream" title="NG-Stream"></button>
+            
+            <button type="button" class="stage-dot-btn " data-stage-idx="3" aria-label="NG-Jobs" title="NG-Jobs"></button>
+            
+            <button type="button" class="stage-dot-btn " data-stage-idx="4" aria-label="Dakar Shop" title="Dakar Shop"></button>
+            
+            <button id="stageNextBtn" type="button" class="stage-nav-btn" aria-label="Projet suivant">→</button>
+          </div>
+        </div>
+
+        <div class="stage-viewport" id="stageOpenArea" data-open-project="delipay">
+          <img id="heroStageImg" src="./static/images/projects/delipay_home.webp" alt="Capture DeliPay" fetchpriority="high" />
+          <div class="stage-floating-tag">
+            <span class="status-dot" style="width:6px;height:6px;"></span>
+            <span id="stageStackTag">Node.js / Fastify 5 · SQLite WAL</span>
+          </div>
+          <div class="stage-progress-track">
+            <div id="stageProgressBar" class="stage-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="stage-footer">
+          <div>
+            <strong id="heroStageTitle">DeliPay</strong>
+            <span id="heroStageSub">Fintech · Plateforme Web &amp; API · Gabon · Afrique</span>
+          </div>
+          <button id="heroStageBtn" type="button" class="btn btn-ghost btn-sm" data-open-project="delipay">Explorer ↗</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Python · Flask</span>
+    <span class="marquee-item">Node.js · Fastify 5</span>
+    <span class="marquee-item">Applications Web</span>
+    <span class="marquee-item">MySQL &amp; SQLite WAL</span>
+    <span class="marquee-item">Plateformes SaaS</span>
+    <span class="marquee-item">APIs &amp; Paiements</span>
+    <span class="marquee-item">Docker &amp; Nginx</span>
+    <span class="marquee-item">JavaScript · Tailwind</span>
+    <span class="marquee-item">Python · Flask</span>
+    <span class="marquee-item">Node.js · Fastify 5</span>
+    <span class="marquee-item">Applications Web</span>
+    <span class="marquee-item">MySQL &amp; SQLite WAL</span>
+    <span class="marquee-item">Plateformes SaaS</span>
+    <span class="marquee-item">APIs &amp; Paiements</span>
+    <span class="marquee-item">Docker &amp; Nginx</span>
+    <span class="marquee-item">JavaScript · Tailwind</span>
+  </div>
+</div>
+  <section id="projets" class="section">
+  <div class="container">
+    <div class="section-top" data-reveal>
+      <div>
+        <span class="eyebrow">01 · Réalisations</span>
+        <h2>Projets sélectionnés</h2>
+        <p class="section-sub">Survolez ou sélectionnez un projet pour explorer son interface en direct, sans surcharge visuelle.</p>
+      </div>
+
+      <div class="projects-controls">
+        <div class="sliding-tabs" id="projectFilters" role="tablist">
+          <div class="sliding-indicator" id="filterIndicator"></div>
+          <button type="button" class="sliding-tab active" data-filter="all">Tous</button>
+          <button type="button" class="sliding-tab" data-filter="fintech">Fintech</button>
+          <button type="button" class="sliding-tab" data-filter="ecommerce">E-commerce</button>
+          <button type="button" class="sliding-tab" data-filter="streaming">Streaming</button>
+          <button type="button" class="sliding-tab" data-filter="plateformes">Emploi</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VITRINE STUDIO INTERACTIVE (Style Awwwards / Linear : Index épuré à gauche + Grande scène unique à droite) -->
+    <div class="studio-showcase-grid" id="studioShowcase" data-reveal>
+      <!-- Colonne gauche : Index architectural silencieux -->
+      <div class="studio-index" id="studioIndex" role="listbox" aria-label="Liste des projets">
+        
+        <button
+          type="button"
+          class="studio-row active"
+          data-category="fintech"
+          data-project-id="delipay"
+          aria-selected="true"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>DeliPay</h3>
+              <span class="studio-row-year mono">2026</span>
+            </div>
+            <div class="studio-row-meta">Fintech · Plateforme Web &amp; API · Gabon · Afrique</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="delipay" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+        </button>
+        
+        <button
+          type="button"
+          class="studio-row "
+          data-category="ecommerce"
+          data-project-id="ng-shop"
+          aria-selected="false"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>NG Shop</h3>
+              <span class="studio-row-year mono">2026</span>
+            </div>
+            <div class="studio-row-meta">SaaS E-commerce Multi-Boutiques · Gabon &amp; Afrique Centrale</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="ng-shop" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+        </button>
+        
+        <button
+          type="button"
+          class="studio-row "
+          data-category="streaming"
+          data-project-id="ng-stream"
+          aria-selected="false"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>NG-Stream</h3>
+              <span class="studio-row-year mono">2026</span>
+            </div>
+            <div class="studio-row-meta">Plateforme Streaming PWA · Application Web (PWA)</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="ng-stream" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+        </button>
+        
+        <button
+          type="button"
+          class="studio-row "
+          data-category="plateformes"
+          data-project-id="ng-jobs"
+          aria-selected="false"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>NG-Jobs</h3>
+              <span class="studio-row-year mono">2025</span>
+            </div>
+            <div class="studio-row-meta">Emploi &amp; Services · 9 Provinces du Gabon</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="ng-jobs" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+        </button>
+        
+        <button
+          type="button"
+          class="studio-row "
+          data-category="ecommerce"
+          data-project-id="dakar-shop"
+          aria-selected="false"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>Dakar Shop</h3>
+              <span class="studio-row-year mono">2026</span>
+            </div>
+            <div class="studio-row-meta">Site E-commerce · Dakar, Sénégal</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="dakar-shop" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+        </button>
+        
+      </div>
+
+      <!-- Colonne droite : Grande vitrine unique haute définition -->
+      <article class="surface-card studio-stage" id="studioStageCard">
+        <div class="showcase-bar">
+          <div class="showcase-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="showcase-url mono" id="showcaseUrl">ng-tech.app / delipay</div>
+          <button type="button" class="showcase-zoom-btn" id="showcaseZoomBtn" title="Voir en plein écran" aria-label="Voir en plein écran">
+            Plein écran ⤢
+          </button>
+        </div>
+
+        <div class="showcase-viewport" id="showcaseViewport">
+          <img
+            id="showcaseImg"
+            src="./static/images/projects/delipay_home.webp"
+            alt="Capture DeliPay"
+            decoding="async"
+          />
+          <div class="showcase-screens" id="showcaseScreens" style="display:none;"></div>
+        </div>
+
+        <div class="showcase-details">
+          <div class="showcase-copy">
+            <div class="showcase-kicker mono" id="showcaseKicker">Fintech · Plateforme Web &amp; API · Gabon · Afrique</div>
+            <h3 id="showcaseTitle">DeliPay</h3>
+            <p id="showcaseDesc">Plateforme financière en FCFA : compte relié à Airtel Money &amp; Moov Money, transferts @DeliTag à 0 FCFA et gestion de cartes virtuelles Visa &amp; Mastercard.</p>
+          </div>
+
+          <div class="showcase-footer">
+            <div class="stack-pills" id="showcaseStack">
+              
+              <span class="pill">Node.js / Fastify 5</span>
+              
+              <span class="pill">SQLite WAL</span>
+              
+              <span class="pill">Web App &amp; API</span>
+              
+              <span class="pill">API SasPay v1</span>
+              
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="showcaseOpenBtn" data-open-project="delipay">
+              Étude de cas ↗
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+  <section id="apropos" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="about-layout">
+      <!-- Bloc À propos éditorial épuré & authentique -->
+      <article class="surface-card about-editorial" data-reveal>
+        <div class="about-editorial-head">
+          <h2>À propos</h2>
+        </div>
+
+        <div class="about-prose">
+          <p>
+            Je suis <strong>Delicat Ngoma Lawrence</strong>, <strong>AI-Assisted Full Stack Developer</strong>. Je conçois des sites web, des plateformes SaaS et des applications métiers qui répondent à des besoins concrets.
+          </p>
+
+          <p>
+            J'interviens de bout en bout, de la conception des interfaces web et de la logique applicative jusqu'à la mise en ligne et à l'accompagnement. Pour moi, comprendre le métier du client compte autant que produire un code fiable.
+          </p>
+
+          <p>
+            J'ai fondé <a href="#contact" class="about-link">NG TECH (NGOMA Global Tech)</a> pour accompagner les entreprises et commerçants dans leurs projets numériques. Je développe également mes propres produits web, notamment <span class="about-link" data-open-project="delipay">DeliPay</span> (plateforme financière web et APIs de paiement), <span class="about-link" data-open-project="ng-shop">NG Shop</span> (plateforme e-commerce multi-boutiques) et <span class="about-link" data-open-project="ng-stream">NG-Stream</span> (plateforme de streaming web PWA).
+          </p>
+
+          <p>
+            Découvrez <a href="#projets" class="about-link">mes réalisations</a>, explorez <a href="#expertise" class="about-link">mon expertise technique</a>, ou <a href="#contact" class="about-link">contactez-moi</a> pour parler d'un site web, d'une boutique en ligne ou d'une application sur mesure.
+          </p>
+        </div>
+      </article>
+
+      <!-- Colonne droite : Photo authentique + Repères synthétiques -->
+      <div class="about-aside-col" data-reveal>
+        <figure class="surface-card about-photo-card">
+          <img
+            src="./static/images/delicat_thinkpad.webp"
+            alt="Delicat Ngoma Lawrence — AI-Assisted Full Stack Developer"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption class="about-photo-caption">
+            <span class="status-dot" style="width:7px;height:7px;"></span>
+            <span>Delicat Ngoma Lawrence · NG TECH</span>
+          </figcaption>
+        </figure>
+
+        <aside class="surface-card about-facts">
+          <div class="fact-row">
+            <small>Rôle</small>
+            <strong>AI-Assisted Full Stack Developer</strong>
+          </div>
+          <div class="fact-row">
+            <small>Structure</small>
+            <strong>NG TECH · NGOMA Global Tech</strong>
+          </div>
+          <div class="fact-row">
+            <small>Spécialité</small>
+            <strong>Sites web, E-commerce &amp; Applications SaaS</strong>
+          </div>
+          <div class="fact-row">
+            <small>Approche</small>
+            <strong>Sur mesure · Conception au déploiement</strong>
+          </div>
+          <div class="fact-row">
+            <small>Contact direct</small>
+            <strong>+221 77 464 40 88</strong>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+  <section id="expertise" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="section-top" data-reveal>
+      <div>
+        <span class="eyebrow">02 · Expertise</span>
+        <h2>Architecture Web &amp; fonctionnement</h2>
+      </div>
+    </div>
+
+    <!-- MAJ Futuriste : Pipeline d'Architecture Web Interactif Animé (SVG flux live) -->
+    <div class="surface-card arch-pipeline-card" data-reveal>
+      <div class="arch-head">
+        <span class="mono" style="font-size:0.72rem; color:var(--gold); text-transform:uppercase;">Chaîne complète maîtrisée · cliquez sur un bloc</span>
+        <span class="mono" style="font-size:0.7rem; color:var(--ink-muted);">FLUX EN TEMPS RÉEL</span>
+      </div>
+
+      <div class="arch-flow" id="archFlow">
+        <button type="button" class="arch-node" data-arch-tab="frontend">
+          <span class="arch-step">01</span>
+          <strong>Interface Web</strong>
+          <small>Design · Responsive · JS</small>
+        </button>
+
+        <div class="arch-connector" aria-hidden="true">
+          <svg viewBox="0 0 64 16" fill="none"><line x1="0" y1="8" x2="64" y2="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="3" cy="8" fill="var(--gold)"><animate attributeName="cx" from="2" to="62" dur="2.2s" repeatCount="indefinite"/></circle></svg>
+        </div>
+
+        <button type="button" class="arch-node active" data-arch-tab="backend">
+          <span class="arch-step">02</span>
+          <strong>API &amp; Logique</strong>
+          <small>Python Flask · Node.js</small>
+        </button>
+
+        <div class="arch-connector" aria-hidden="true">
+          <svg viewBox="0 0 64 16" fill="none"><line x1="0" y1="8" x2="64" y2="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="3" cy="8" fill="var(--gold)"><animate attributeName="cx" from="2" to="62" dur="2.2s" begin="0.55s" repeatCount="indefinite"/></circle></svg>
+        </div>
+
+        <button type="button" class="arch-node" data-arch-tab="data">
+          <span class="arch-step">03</span>
+          <strong>Base de Données</strong>
+          <small>MySQL · SQLite ACID</small>
+        </button>
+
+        <div class="arch-connector" aria-hidden="true">
+          <svg viewBox="0 0 64 16" fill="none"><line x1="0" y1="8" x2="64" y2="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="3" cy="8" fill="var(--emerald)"><animate attributeName="cx" from="2" to="62" dur="2.2s" begin="1.1s" repeatCount="indefinite"/></circle></svg>
+        </div>
+
+        <button type="button" class="arch-node" data-arch-tab="data">
+          <span class="arch-step">04</span>
+          <strong>Paiements &amp; Prod</strong>
+          <small>APIs · WhatsApp · VPS</small>
+        </button>
+      </div>
+    </div>
+
+    <div class="bento-split" style="margin-top:22px;">
+      <!-- Explorateur interactif de Stack -->
+      <div class="surface-card bento-box" data-reveal>
+        <div class="sliding-tabs" id="stackTabs" role="tablist">
+          <div class="sliding-indicator" id="stackIndicator"></div>
+          <button type="button" class="sliding-tab active" data-stack-tab="backend">Backend &amp; APIs</button>
+          <button type="button" class="sliding-tab" data-stack-tab="frontend">Frontend &amp; Web UI</button>
+          <button type="button" class="sliding-tab" data-stack-tab="data">Données &amp; Production</button>
+        </div>
+
+        <div id="stackDetailPanel" class="stack-detail-panel"></div>
+      </div>
+
+      <!-- Timeline interactive : Comment je travaille -->
+      <div class="surface-card bento-box" data-reveal>
+        <span class="mono" style="font-size:0.72rem; color:var(--gold); text-transform:uppercase;">Processus &amp; accompagnement</span>
+        <div class="accordion timeline-acc" id="methodAccordion">
+          <div class="acc-item open">
+            <button type="button" class="acc-trigger">
+              <span>01 · Cadrage métier &amp; devis transparent</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content" style="max-height:140px;">
+              <div class="acc-inner">
+                Un échange court sur WhatsApp ou par appel pour comprendre votre activité, prioriser les fonctionnalités utiles et définir une proposition claire avant de coder.
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>02 · Interface claire &amp; validation mobile</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content">
+              <div class="acc-inner">
+                Je conçois des interfaces web lisibles et rapides sur smartphone comme sur ordinateur, validées avec vous à chaque étape clé.
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>03 · Développement full-stack rapide</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content">
+              <div class="acc-inner">
+                Grâce à une architecture Python/Node structurée et à un workflow assisté par IA maîtrisé, je livre des applications propres, testées et évolutives dans des délais maîtrisés.
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>04 · Déploiement &amp; accompagnement</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content">
+              <div class="acc-inner">
+                Mise en ligne sur votre nom de domaine ou serveur, sécurisation des accès et prise en main rapide par votre équipe.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <section id="simulateur" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="section-top" data-reveal>
+      <div>
+        <span class="eyebrow">03 · Cadrage de Projet Web</span>
+        <h2>Définissez votre projet web en quelques clics</h2>
+        <p class="section-sub">Sélectionnez le type de plateforme web et les fonctionnalités souhaitées. Chaque projet étant unique, nous n'affichons pas de tarif fixe : contactez-nous pour plus d'informations et une proposition sur mesure.</p>
+      </div>
+    </div>
+
+    <div class="surface-card estimator-card" data-reveal>
+      <div class="estimator-grid">
+        <div>
+          <div class="mono" style="font-size:0.73rem; color:var(--gold); text-transform:uppercase; margin-bottom:10px;">1. Type de solution web</div>
+          <div class="est-options-grid" id="estTypeGrid">
+            <button type="button" class="est-type-btn active" data-est-type="site">
+              <strong>Site Web Professionnel</strong>
+              <small>Vitrine moderne, SEO &amp; prise de contact</small>
+            </button>
+            <button type="button" class="est-type-btn" data-est-type="ecom">
+              <strong>Boutique E-commerce</strong>
+              <small>Catalogue, panier, stocks &amp; commandes en ligne</small>
+            </button>
+            <button type="button" class="est-type-btn" data-est-type="app">
+              <strong>Application Web / SaaS</strong>
+              <small>Plateforme multi-utilisateurs, comptes &amp; back-office</small>
+            </button>
+            <button type="button" class="est-type-btn" data-est-type="logiciel">
+              <strong>Logiciel Métier Web</strong>
+              <small>Outil de gestion interne, portail client &amp; API</small>
+            </button>
+          </div>
+
+          <div class="mono" style="font-size:0.73rem; color:var(--gold); text-transform:uppercase; margin-bottom:10px;">2. Modules souhaités (optionnel)</div>
+          <div class="est-addons" id="estAddons">
+            <button type="button" class="est-addon-btn" data-addon-label="Paiement en ligne / Mobile Money">+ Paiement en ligne / Mobile Money</button>
+            <button type="button" class="est-addon-btn" data-addon-label="Tableau de bord Admin & Stats">+ Dashboard Admin &amp; Stats</button>
+            <button type="button" class="est-addon-btn" data-addon-label="Facturation PDF & Export Excel">+ Factures PDF &amp; Export Excel</button>
+            <button type="button" class="est-addon-btn" data-addon-label="Commande & Notifications WhatsApp">+ Intégration WhatsApp</button>
+            <button type="button" class="est-addon-btn" data-addon-label="Mise en ligne & Nom de domaine">+ Déploiement &amp; Domaine</button>
+          </div>
+        </div>
+
+        <aside class="est-summary">
+          <div>
+            <span class="mono" style="font-size:0.71rem; color:var(--ink-muted); text-transform:uppercase;">Tarification</span>
+            <div class="est-price" id="estBudgetValue" style="font-size:1.55rem; margin-top:4px;">Sur devis personnalisé</div>
+            <p style="margin:8px 0 0; font-size:0.84rem; color:var(--ink-secondary); line-height:1.5;">
+              Contactez-nous pour plus d'informations, échanger sur votre besoin et recevoir une proposition sur mesure.
+            </p>
+          </div>
+
+          <div style="display:grid; gap:12px; font-size:0.86rem; border-top:1px solid var(--border); padding-top:14px;">
+            <div>
+              <span class="mono" style="font-size:0.69rem; color:var(--ink-muted); text-transform:uppercase; display:block; margin-bottom:7px;">Votre sélection</span>
+              <div id="estSummaryBadges" class="est-summary-badges">
+                <span class="est-chip-main">Site Web Professionnel</span>
+              </div>
+            </div>
+
+            <ul class="est-includes">
+              <li>Design sur mesure &amp; interface fluide</li>
+              <li>Adapté ordinateur &amp; smartphone</li>
+              <li>Accompagnement mise en ligne</li>
+            </ul>
+          </div>
+
+          <div style="display:grid; gap:8px;">
+            <a id="estWhatsappBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;">
+              Nous contacter sur WhatsApp →
+            </a>
+            <a href="#contact" class="btn btn-ghost btn-sm" style="width:100%;">
+              Ou envoyer un message via le formulaire ↓
+            </a>
+            <div class="mono" style="font-size:0.7rem; color:var(--ink-muted); text-align:center; margin-top:2px;">
+              Réponse rapide · Premier échange offert
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+  <section id="contact" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="surface-card contact-card" data-reveal>
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">04 · Contact</span>
+          <h2 style="font-size:clamp(1.75rem,3vw,2.35rem); margin:0 0 12px;">Parlons de votre projet</h2>
+          <p style="color:var(--ink-secondary); margin:0;">
+            Un site web, une boutique e-commerce ou une application métier sur mesure ? Écrivez directement à <strong>Delicat Ngoma Lawrence</strong> sur WhatsApp ou laissez votre message ici.
+          </p>
+
+          <div class="contact-links">
+            <a
+              href="https://wa.me/221774644088?text=Bonjour%20Delicat%20(NGOMA%20Global%20Tech)%2C%20je%20viens%20de%20consulter%20votre%20portfolio%20et%20je%20souhaite%20discuter%20d%27un%20projet."
+              target="_blank"
+              rel="noopener"
+              class="contact-link-row"
+            >
+              <span>WhatsApp · <strong>+221 77 464 40 88</strong></span>
+              <span class="mono" style="color:var(--gold);">Ouvrir ↗</span>
+            </a>
+
+            <button type="button" id="copyPhoneBtn" class="contact-link-row" style="width:100%; cursor:pointer; font-family:inherit; color:var(--ink);">
+              <span>Téléphone · <strong>+221 77 464 40 88</strong></span>
+              <span id="copyPhoneLabel" class="mono" style="color:var(--ink-secondary);">Copier</span>
+            </button>
+
+            <button type="button" id="copyEmailBtn" class="contact-link-row" style="width:100%; cursor:pointer; font-family:inherit; color:var(--ink);">
+              <span>Email · <strong>contact@ngomaglobaltech.com</strong></span>
+              <span id="copyEmailLabel" class="mono" style="color:var(--ink-secondary);">Copier</span>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <div class="scope-chips" id="scopeChips">
+            <button type="button" class="scope-chip active" data-scope="Application web / logiciel">Application web</button>
+            <button type="button" class="scope-chip" data-scope="Site web professionnel">Site vitrine</button>
+            <button type="button" class="scope-chip" data-scope="Boutique E-commerce">E-commerce</button>
+            <button type="button" class="scope-chip" data-scope="Logiciel métier / SaaS Web">Logiciel métier web</button>
+          </div>
+
+          <form id="leadForm" class="form-grid">
+            <input type="hidden" id="leadService" value="Application web / logiciel" />
+            <div class="form-row">
+              <div class="field">
+                <input id="leadName" type="text" placeholder="Votre nom *" required />
+              </div>
+              <div class="field">
+                <input id="leadWhatsapp" type="text" placeholder="Votre numéro WhatsApp *" required />
+              </div>
+            </div>
+            <div class="field">
+              <input id="leadCompany" type="text" placeholder="Entreprise ou activité (optionnel)" />
+            </div>
+            <div class="field">
+              <textarea id="leadMessage" rows="3" placeholder="Décrivez brièvement votre projet..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width:100%;">Envoyer ma demande</button>
+          </form>
+
+          <div id="leadSuccess" style="display:none; margin-top:14px; padding:14px 16px; border-radius:12px; background:var(--emerald-soft); border:1px solid rgba(16,185,129,0.3);">
+            <div style="font-weight:700; color:var(--emerald); margin-bottom:8px;">Message bien enregistré.</div>
+            <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ouvrir WhatsApp avec votre message →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:var(--ink);">Delicat Ngoma Lawrence</strong> · NGOMA Global Tech
+      </div>
+      <div class="mono" style="font-size:0.76rem;">
+        Dakar (Sénégal) · Libreville (Gabon) · +221 77 464 40 88
+      </div>
+    </div>
+  </footer>
+
+  <div id="projectDrawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+  <div class="drawer-panel">
+    <div class="drawer-head">
+      <div>
+        <span id="drawerMeta" class="mono" style="font-size:0.71rem; color:var(--gold);">PROJET</span>
+        <h3 id="drawerTitle" style="margin:3px 0 0; font-size:1.38rem;">Projet</h3>
+      </div>
+      <button id="drawerCloseBtn" type="button" class="drawer-close" aria-label="Fermer">×</button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-img-wrap" id="drawerImgWrap">
+        <img id="drawerImg" class="drawer-img" src="" alt="" />
+        <button id="drawerZoomBtn" type="button" class="drawer-zoom-btn" title="Voir en plein écran" aria-label="Voir la capture en plein écran">Plein écran ⤢</button>
+      </div>
+
+      <div id="drawerGalleryBar" class="gallery-thumbs"></div>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+        <div id="drawerStack" class="stack-pills"></div>
+        <span id="drawerLocation" class="mono" style="font-size:0.74rem; color:var(--ink-muted);"></span>
+      </div>
+
+      <p id="drawerContext" style="margin:0; color:var(--ink-secondary); font-size:0.94rem;"></p>
+
+      <div>
+        <div class="drawer-tabs">
+          <button type="button" class="drawer-tab-btn active" data-drawer-tab="highlights">Fonctionnalités</button>
+          <button type="button" class="drawer-tab-btn" data-drawer-tab="architecture">Architecture</button>
+        </div>
+        <ul id="drawerList" class="drawer-list" style="margin-top:14px;"></ul>
+      </div>
+
+      <div style="padding-top:16px; border-top:1px solid var(--border); display:flex; gap:10px; flex-wrap:wrap;">
+        <a id="drawerWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="flex:1;">Discuter d'un projet similaire sur WhatsApp →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAJ Futuriste : Lightbox Plein Écran HD pour inspecter les captures réelles -->
+<div id="lightboxModal" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Aperçu plein écran">
+  <button id="lightboxCloseBtn" type="button" class="lightbox-close" aria-label="Fermer le plein écran">×</button>
+  <figure class="lightbox-figure">
+    <img id="lightboxImg" src="" alt="" />
+    <figcaption id="lightboxCaption" class="mono"></figcaption>
+  </figure>
+</div>
+  <div id="cmdPalette" class="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Navigation rapide">
+  <div class="cmd-dialog">
+    <div class="cmd-input-row">
+      <span class="mono" style="color:var(--gold); font-size:0.85rem;">&gt;_</span>
+      <input id="cmdInput" class="cmd-input" type="text" placeholder="Aller à un projet, une section ou changer de thème..." autocomplete="off" />
+      <span class="mono" style="font-size:0.7rem; color:var(--ink-muted);">ESC</span>
+    </div>
+    <div id="cmdList" class="cmd-list"></div>
+  </div>
+</div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    window.NGOMA_BRAND = {
+      name: "NGOMA Global Tech",
+      founder: "Delicat Ngoma Lawrence",
+      whatsapp: "221774644088",
+      whatsappDisplay: "+221 77 464 40 88",
+      email: "contact@ngomaglobaltech.com"
+    };
+    window.showToast = function (msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
+    };
+    window.syncSlidingIndicator = function (wrapEl, indicatorEl) {
+      const active = wrapEl && wrapEl.querySelector(".sliding-tab.active");
+      if (!indicatorEl || !active) return;
+      indicatorEl.style.width = active.offsetWidth + "px";
+      indicatorEl.style.height = active.offsetHeight + "px";
+      indicatorEl.style.transform = `translate3d(${active.offsetLeft}px, ${active.offsetTop}px, 0)`;
+    };
+  </script>
+  <script src="./static/js/starfield.js" defer></script>
+  
+<script>
+  window.REAL_PROJECTS = [{"architecture": ["Backend HTTP Fastify 5 avec rate-limiting, authentification Bearer/Cookies et webhooks HMAC-SHA256.", "Persistance SQLite ACID en mode WAL (comptes, sessions, b\u00e9n\u00e9ficiaires, transferts, cartes).", "Conteneurisation compl\u00e8te Docker \u0026 docker-compose pr\u00eate pour serveur VPS."], "category": "fintech", "category_label": "Fintech \u00b7 Plateforme Web \u0026 API", "context": "Plateforme financi\u00e8re web et backend API con\u00e7ue pour simplifier les paiements num\u00e9riques et les achats internationaux en FCFA : d\u00e9p\u00f4ts et retraits Mobile Money, envois instantan\u00e9s entre utilisateurs @DeliTag et gestion de cartes virtuelles Visa/Mastercard.", "featured": false, "gallery": [{"label": "Interface Web \u0026 Cartes Visa", "src": "./static/images/projects/delipay_home.webp"}], "highlights": ["Compte num\u00e9rique FCFA reli\u00e9 aux r\u00e9seaux Airtel Money et Moov Money (d\u00e9p\u00f4ts et retraits automatis\u00e9s).", "Envois instantan\u00e9s \u00e0 0 FCFA entre @DeliTag avec validation s\u00e9curis\u00e9e par code PIN.", "Cartes virtuelles Visa \u0026 Mastercard en FCFA (recharge, gel, plafonds et suivi d\u0027op\u00e9rations).", "Interface Web responsive et PWA connect\u00e9e en temps r\u00e9el \u00e0 l\u0027API financi\u00e8re."], "id": "delipay", "image": "./static/images/projects/delipay_home.webp", "location": "Gabon \u00b7 Afrique", "name": "DeliPay", "number": "01", "short_desc": "Plateforme financi\u00e8re en FCFA : compte reli\u00e9 \u00e0 Airtel Money \u0026 Moov Money, transferts @DeliTag \u00e0 0 FCFA et gestion de cartes virtuelles Visa \u0026 Mastercard.", "stack": ["Node.js / Fastify 5", "SQLite WAL", "Web App \u0026 API", "API SasPay v1", "Docker"], "year": "2026"}, {"architecture": ["Application Factory Flask modulaire (models, routes, utils, migrations Flask-Migrate, tests Pytest).", "Architecture multi-tenant SQLAlchemy + d\u00e9ploiement production Docker Compose \u0026 reverse proxy Nginx."], "category": "ecommerce", "category_label": "SaaS E-commerce Multi-Boutiques", "context": "Plateforme SaaS multi-tenant compl\u00e8te permettant aux commer\u00e7ants de lancer leur boutique en ligne avec onboarding guid\u00e9, paiements int\u00e9gr\u00e9s, suivi des livraisons et tableau de bord analytique.", "featured": false, "gallery": [{"label": "Portail NG Shop", "src": "./static/images/projects/ngoma_shop_home.webp"}, {"label": "Boutique D\u00e9mo Libreville", "src": "./static/images/projects/ngoma_shop_demo.webp"}], "highlights": ["Cr\u00e9ation de boutique personnalis\u00e9e (logo, couleurs, catalogue, variantes produits et zones de livraison).", "Int\u00e9grations paiements en ligne (JoonaPay, Paystack, Stripe), partage WhatsApp et SMS Twilio.", "Authentification renforc\u00e9e avec Google OAuth, double authentification (2FA) et gestion des r\u00f4les.", "Dashboard marchand avec graphiques, exports PDF/Excel et plans d\u0027abonnement (Free, Starter, Pro)."], "id": "ng-shop", "image": "./static/images/projects/ngoma_shop_home.webp", "location": "Gabon \u0026 Afrique Centrale", "name": "NG Shop", "number": "02", "short_desc": "Infrastructure e-commerce qui transforme les discussions WhatsApp en commandes structur\u00e9es : boutique en 5 min, gestion des stocks, bons coursiers GPS et paiements.", "stack": ["Python", "Flask", "SQLAlchemy", "MySQL", "Docker \u0026 Nginx"], "year": "2026"}, {"architecture": ["Backend Python Flask organis\u00e9 en Blueprints sp\u00e9cialis\u00e9s (movies, series, watch, profiles, party, admin).", "Base de donn\u00e9es MySQL et syst\u00e8me de cache SWR pour acc\u00e9l\u00e9rer le chargement du catalogue."], "category": "streaming", "category_label": "Plateforme Streaming PWA", "context": "Plateforme de streaming web installable (PWA) structur\u00e9e par univers (Films, S\u00e9ries, Anime, Jeunesse) avec reprise de lecture, Watch Party et gestion de catalogue automatis\u00e9e.", "featured": false, "gallery": [{"label": "Accueil \u0026 Catalogue 4K", "src": "./static/images/projects/ng_stream_home.webp"}], "highlights": ["Navigation fluide par cat\u00e9gories (Films, S\u00e9ries, Anime, Jeunesse), recherche et liste de favoris.", "Application Web Progressive (PWA) installable sur ordinateur et smartphone.", "Gestion multi-profils, suivi de progression et module Watch Party.", "Dashboard administrateur complet avec enrichissement automatique des fiches via l\u0027API TMDB."], "id": "ng-stream", "image": "./static/images/projects/ng_stream_home.webp", "location": "Application Web (PWA)", "name": "NG-Stream", "number": "03", "short_desc": "Plateforme de streaming multi-catalogues (Films, S\u00e9ries, Anime, Jeunesse) avec lecteur HD/4K, installation PWA, profils utilisateurs et import TMDB.", "stack": ["Python", "Flask", "MySQL", "PWA", "API TMDB"], "year": "2026"}, {"architecture": ["Backend Flask + SQLAlchemy + Flask-Login + protection CSRF Flask-WTF.", "Base relationnelle MySQL et interface responsive con\u00e7ue avec Tailwind CSS."], "category": "plateformes", "category_label": "Emploi \u0026 Services", "context": "Plateforme con\u00e7ue pour connecter directement recruteurs, particuliers, candidats et artisans qualifi\u00e9s dans les 9 provinces du Gabon sans interm\u00e9diaire.", "featured": false, "gallery": [{"label": "Accueil \u00b7 9 Provinces", "src": "./static/images/projects/ng_jobs_home.webp"}, {"label": "Offres d\u0027emploi", "src": "./static/images/projects/ng_jobs_catalog.webp"}, {"label": "Annuaire Services", "src": "./static/images/projects/ng_jobs_services.webp"}], "highlights": ["Double annuaire : offres d\u0027emploi (Entreprises \u0026 Particuliers) et services locaux par cat\u00e9gorie.", "Filtrage multicrit\u00e8res par m\u00e9tier, contrat (CDI, CDD, Stage), province et quartier.", "Contact direct en un clic via WhatsApp ou appel t\u00e9l\u00e9phonique + gestion des favoris.", "Espace membre complet et back-office d\u0027administration pour la mod\u00e9ration."], "id": "ng-jobs", "image": "./static/images/projects/ng_jobs_home.webp", "location": "9 Provinces du Gabon", "name": "NG-Jobs", "number": "04", "short_desc": "Portail d\u0027offres d\u0027emploi et d\u0027annuaire de services couvrant les 9 provinces du Gabon avec mise en relation directe WhatsApp et t\u00e9l\u00e9phone.", "stack": ["Python", "Flask", "SQLAlchemy", "MySQL", "Tailwind CSS"], "year": "2025"}, {"architecture": ["Frontend statique ultra-rapide sans framework lourd, optimis\u00e9 pour les connexions mobiles."], "category": "ecommerce", "category_label": "Site E-commerce", "context": "Site e-commerce rapide et mobile-first permettant aux clients \u00e0 Dakar de trouver leur maillot, choisir leur taille et valider la commande en quelques secondes sur WhatsApp.", "featured": false, "gallery": [{"label": "Catalogue Clubs", "src": "./static/images/projects/dakar_shop_catalog.webp"}, {"label": "Page d\u0027accueil", "src": "./static/images/projects/dakar_shop_home.webp"}], "highlights": ["Filtrage en direct par club en JavaScript sans rechargement de page.", "Fiches produits d\u00e9taill\u00e9es avec s\u00e9lection de taille et badges de stock.", "G\u00e9n\u00e9ration automatique du message WhatsApp pr\u00e9-rempli pour livraison locale."], "id": "dakar-shop", "image": "./static/images/projects/dakar_shop_catalog.webp", "location": "Dakar, S\u00e9n\u00e9gal", "name": "Dakar Shop", "number": "05", "short_desc": "Boutique en ligne l\u00e9g\u00e8re d\u00e9di\u00e9e aux maillots de football \u00e0 Dakar : recherche instantan\u00e9e par club, fiches produits et commande rapide via WhatsApp.", "stack": ["HTML5", "CSS3", "JavaScript Vanilla", "WhatsApp Checkout"], "year": "2026"}];
+</script>
+<script src="./static/js/projects.js" defer></script>
+<script src="./static/js/navigation.js" defer></script>
+<script src="./static/js/interactions.js" defer></script>
+
+</body>
+</html>

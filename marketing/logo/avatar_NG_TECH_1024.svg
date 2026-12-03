@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="av_bg" cx="30%" cy="22%" r="80%">
+      <stop offset="0%" stop-color="#1A2133"/>
+      <stop offset="55%" stop-color="#0C101A"/>
+      <stop offset="100%" stop-color="#07090F"/>
+    </radialGradient>
+    <radialGradient id="av_glow" cx="78%" cy="76%" r="55%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#av_bg)"/>
+  <rect width="512" height="512" rx="96" fill="url(#av_glow)"/>
+  <rect x="6" y="6" width="500" height="500" rx="90" stroke="#EF4444" stroke-opacity="0.26" stroke-width="3"/>
+  <g transform="translate(46, 92) scale(2.84)">
+    
+  <defs>
+    <linearGradient id="av_m" x1="22" y1="22" x2="124" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+    <linearGradient id="av_o" x1="12" y1="88" x2="136" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="48%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#F87171"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+    <mask id="av_k">
+      <rect width="148" height="116" fill="white"/>
+      <path d="M10 83C19 101 58 103 97 86C128 73 142 54 134 38" stroke="black" stroke-width="12.5" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <path d="M12 78C5 63 22 41 56 28C93 14 126 19 134 36" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="3.6" stroke-linecap="round"/>
+  <g mask="url(#av_k)">
+    <polygon points="24,89 24,27 36,27 61,67 61,27 72,27 72,89 60,89 35,49 35,89" fill="url(#av_m)"/>
+    <polygon points="118,39 118,27 91,27 80,38 80,78 91,89 118,89 118,53 98,53 98,63 107,63 107,77 95,77 91,73 91,42 95,38 118,38" fill="url(#av_m)"/>
+  </g>
+  <path d="M12 80C21 98 59 101 97 85C127 72 141 54 134 38" stroke="url(#av_o)" stroke-width="5.2" stroke-linecap="round"/>
+  <circle cx="122" cy="24" r="5.2" fill="#EF4444"/>
+  <circle cx="122" cy="24" r="9.2" stroke="#EF4444" stroke-opacity="0.35" stroke-width="1.6"/>
+
+  </g>
+</svg>

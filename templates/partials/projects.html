@@ -1,0 +1,90 @@
+<section id="projets" class="section">
+  <div class="container">
+    <div class="section-top" data-reveal>
+      <div>
+        <span class="eyebrow">01 · Réalisations</span>
+        <h2>Projets sélectionnés</h2>
+        <p class="section-sub">Survolez ou sélectionnez un projet pour explorer son interface en direct, sans surcharge visuelle.</p>
+      </div>
+
+      <div class="projects-controls">
+        <div class="sliding-tabs" id="projectFilters" role="tablist">
+          <div class="sliding-indicator" id="filterIndicator"></div>
+          <button type="button" class="sliding-tab active" data-filter="all">Tous</button>
+          <button type="button" class="sliding-tab" data-filter="fintech">Fintech</button>
+          <button type="button" class="sliding-tab" data-filter="ecommerce">E-commerce</button>
+          <button type="button" class="sliding-tab" data-filter="streaming">Streaming</button>
+          <button type="button" class="sliding-tab" data-filter="plateformes">Emploi</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VITRINE STUDIO INTERACTIVE (Style Awwwards / Linear : Index épuré à gauche + Grande scène unique à droite) -->
+    <div class="studio-showcase-grid" id="studioShowcase" data-reveal>
+      <!-- Colonne gauche : Index architectural silencieux -->
+      <div class="studio-index" id="studioIndex" role="listbox" aria-label="Liste des projets">
+        {% for p in projects %}
+        <button
+          type="button"
+          class="studio-row {% if loop.first %}active{% endif %}"
+          data-category="{{ p.category }}"
+          data-project-id="{{ p.id }}"
+          aria-selected="{% if loop.first %}true{% else %}false{% endif %}"
+        >
+          <span class="studio-row-rail" aria-hidden="true"></span>
+          <div class="studio-row-body">
+            <div class="studio-row-top">
+              <h3>{{ p.name }}</h3>
+              <span class="studio-row-year mono">{{ p.year }}</span>
+            </div>
+            <div class="studio-row-meta">{{ p.category_label }} · {{ p.location }}</div>
+          </div>
+          <span class="studio-row-arrow" data-open-project="{{ p.id }}" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+        </button>
+        {% endfor %}
+      </div>
+
+      <!-- Colonne droite : Grande vitrine unique haute définition -->
+      <article class="surface-card studio-stage" id="studioStageCard">
+        <div class="showcase-bar">
+          <div class="showcase-dots" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="showcase-url mono" id="showcaseUrl">ng-tech.app / {{ projects[0].id }}</div>
+          <button type="button" class="showcase-zoom-btn" id="showcaseZoomBtn" title="Voir en plein écran" aria-label="Voir en plein écran">
+            Plein écran ⤢
+          </button>
+        </div>
+
+        <div class="showcase-viewport" id="showcaseViewport">
+          <img
+            id="showcaseImg"
+            src="{{ projects[0].image }}"
+            alt="Capture {{ projects[0].name }}"
+            decoding="async"
+          />
+          <div class="showcase-screens" id="showcaseScreens" style="display:none;"></div>
+        </div>
+
+        <div class="showcase-details">
+          <div class="showcase-copy">
+            <div class="showcase-kicker mono" id="showcaseKicker">{{ projects[0].category_label }} · {{ projects[0].location }}</div>
+            <h3 id="showcaseTitle">{{ projects[0].name }}</h3>
+            <p id="showcaseDesc">{{ projects[0].short_desc }}</p>
+          </div>
+
+          <div class="showcase-footer">
+            <div class="stack-pills" id="showcaseStack">
+              {% for tech in projects[0].stack[:4] %}
+              <span class="pill">{{ tech }}</span>
+              {% endfor %}
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" id="showcaseOpenBtn" data-open-project="{{ projects[0].id }}">
+              Étude de cas ↗
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>

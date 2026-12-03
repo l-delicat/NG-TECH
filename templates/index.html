@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block content %}
+<main>
+  {% include "partials/hero.html" %}
+  {% include "partials/projects.html" %}
+  {% include "partials/about.html" %}
+  {% include "partials/expertise.html" %}
+  {% include "partials/estimator.html" %}
+  {% include "partials/contact.html" %}
+</main>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  window.REAL_PROJECTS = {{ projects | tojson }};
+</script>
+<script src="{{ url_for('static', filename='js/projects.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/navigation.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/interactions.js') }}" defer></script>
+{% endblock %}

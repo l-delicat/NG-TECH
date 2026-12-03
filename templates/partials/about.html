@@ -1,0 +1,69 @@
+<section id="apropos" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="about-layout">
+      <!-- Bloc À propos éditorial épuré & authentique -->
+      <article class="surface-card about-editorial" data-reveal>
+        <div class="about-editorial-head">
+          <h2>À propos</h2>
+        </div>
+
+        <div class="about-prose">
+          <p>
+            Je suis <strong>{{ brand.founder }}</strong>, <strong>{{ brand.founder_title }}</strong>. Je conçois des sites web, des plateformes SaaS et des applications métiers qui répondent à des besoins concrets.
+          </p>
+
+          <p>
+            J'interviens de bout en bout, de la conception des interfaces web et de la logique applicative jusqu'à la mise en ligne et à l'accompagnement. Pour moi, comprendre le métier du client compte autant que produire un code fiable.
+          </p>
+
+          <p>
+            J'ai fondé <a href="#contact" class="about-link">NG TECH ({{ brand.name }})</a> pour accompagner les entreprises et commerçants dans leurs projets numériques. Je développe également mes propres produits web, notamment <span class="about-link" data-open-project="delipay">DeliPay</span> (plateforme financière web et APIs de paiement), <span class="about-link" data-open-project="ng-shop">NG Shop</span> (plateforme e-commerce multi-boutiques) et <span class="about-link" data-open-project="ng-stream">NG-Stream</span> (plateforme de streaming web PWA).
+          </p>
+
+          <p>
+            Découvrez <a href="#projets" class="about-link">mes réalisations</a>, explorez <a href="#expertise" class="about-link">mon expertise technique</a>, ou <a href="#contact" class="about-link">contactez-moi</a> pour parler d'un site web, d'une boutique en ligne ou d'une application sur mesure.
+          </p>
+        </div>
+      </article>
+
+      <!-- Colonne droite : Photo authentique + Repères synthétiques -->
+      <div class="about-aside-col" data-reveal>
+        <figure class="surface-card about-photo-card">
+          <img
+            src="{{ url_for('static', filename='images/delicat_thinkpad.webp') }}"
+            alt="{{ brand.founder }} — {{ brand.founder_title }}"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption class="about-photo-caption">
+            <span class="status-dot" style="width:7px;height:7px;"></span>
+            <span>{{ brand.founder }} · NG TECH</span>
+          </figcaption>
+        </figure>
+
+        <aside class="surface-card about-facts">
+          <div class="fact-row">
+            <small>Rôle</small>
+            <strong>{{ brand.founder_title }}</strong>
+          </div>
+          <div class="fact-row">
+            <small>Structure</small>
+            <strong>NG TECH · {{ brand.name }}</strong>
+          </div>
+          <div class="fact-row">
+            <small>Spécialité</small>
+            <strong>Sites web, E-commerce &amp; Applications SaaS</strong>
+          </div>
+          <div class="fact-row">
+            <small>Approche</small>
+            <strong>Sur mesure · Conception au déploiement</strong>
+          </div>
+          <div class="fact-row">
+            <small>Contact direct</small>
+            <strong>{{ brand.whatsapp_display }}</strong>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>

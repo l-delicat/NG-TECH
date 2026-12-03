@@ -1,0 +1,70 @@
+<section id="contact" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="surface-card contact-card" data-reveal>
+      <div class="contact-grid">
+        <div>
+          <span class="eyebrow">04 · Contact</span>
+          <h2 style="font-size:clamp(1.75rem,3vw,2.35rem); margin:0 0 12px;">Parlons de votre projet</h2>
+          <p style="color:var(--ink-secondary); margin:0;">
+            Un site web, une boutique e-commerce ou une application métier sur mesure ? Écrivez directement à <strong>{{ brand.founder }}</strong> sur WhatsApp ou laissez votre message ici.
+          </p>
+
+          <div class="contact-links">
+            <a
+              href="https://wa.me/{{ brand.whatsapp_number }}?text=Bonjour%20Delicat%20(NGOMA%20Global%20Tech)%2C%20je%20viens%20de%20consulter%20votre%20portfolio%20et%20je%20souhaite%20discuter%20d%27un%20projet."
+              target="_blank"
+              rel="noopener"
+              class="contact-link-row"
+            >
+              <span>WhatsApp · <strong>{{ brand.whatsapp_display }}</strong></span>
+              <span class="mono" style="color:var(--gold);">Ouvrir ↗</span>
+            </a>
+
+            <button type="button" id="copyPhoneBtn" class="contact-link-row" style="width:100%; cursor:pointer; font-family:inherit; color:var(--ink);">
+              <span>Téléphone · <strong>{{ brand.whatsapp_display }}</strong></span>
+              <span id="copyPhoneLabel" class="mono" style="color:var(--ink-secondary);">Copier</span>
+            </button>
+
+            <button type="button" id="copyEmailBtn" class="contact-link-row" style="width:100%; cursor:pointer; font-family:inherit; color:var(--ink);">
+              <span>Email · <strong>{{ brand.email }}</strong></span>
+              <span id="copyEmailLabel" class="mono" style="color:var(--ink-secondary);">Copier</span>
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <div class="scope-chips" id="scopeChips">
+            <button type="button" class="scope-chip active" data-scope="Application web / logiciel">Application web</button>
+            <button type="button" class="scope-chip" data-scope="Site web professionnel">Site vitrine</button>
+            <button type="button" class="scope-chip" data-scope="Boutique E-commerce">E-commerce</button>
+            <button type="button" class="scope-chip" data-scope="Logiciel métier / SaaS Web">Logiciel métier web</button>
+          </div>
+
+          <form id="leadForm" class="form-grid">
+            <input type="hidden" id="leadService" value="Application web / logiciel" />
+            <div class="form-row">
+              <div class="field">
+                <input id="leadName" type="text" placeholder="Votre nom *" required />
+              </div>
+              <div class="field">
+                <input id="leadWhatsapp" type="text" placeholder="Votre numéro WhatsApp *" required />
+              </div>
+            </div>
+            <div class="field">
+              <input id="leadCompany" type="text" placeholder="Entreprise ou activité (optionnel)" />
+            </div>
+            <div class="field">
+              <textarea id="leadMessage" rows="3" placeholder="Décrivez brièvement votre projet..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold" style="width:100%;">Envoyer ma demande</button>
+          </form>
+
+          <div id="leadSuccess" style="display:none; margin-top:14px; padding:14px 16px; border-radius:12px; background:var(--emerald-soft); border:1px solid rgba(16,185,129,0.3);">
+            <div style="font-weight:700; color:var(--emerald); margin-bottom:8px;">Message bien enregistré.</div>
+            <a id="leadWaLink" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Ouvrir WhatsApp avec votre message →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

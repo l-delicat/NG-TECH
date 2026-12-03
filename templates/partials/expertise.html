@@ -1,0 +1,124 @@
+<section id="expertise" class="section" style="padding-top:12px;">
+  <div class="container">
+    <div class="section-top" data-reveal>
+      <div>
+        <span class="eyebrow">02 · Expertise</span>
+        <h2>Architecture Web &amp; fonctionnement</h2>
+      </div>
+    </div>
+
+    <!-- MAJ Futuriste : Pipeline d'Architecture Web Interactif Animé (SVG flux live) -->
+    <div class="surface-card arch-pipeline-card" data-reveal>
+      <div class="arch-head">
+        <span class="mono" style="font-size:0.72rem; color:var(--gold); text-transform:uppercase;">Chaîne complète maîtrisée · cliquez sur un bloc</span>
+        <span class="mono" style="font-size:0.7rem; color:var(--ink-muted);">FLUX EN TEMPS RÉEL</span>
+      </div>
+
+      <div class="arch-flow" id="archFlow">
+        <button type="button" class="arch-node" data-arch-tab="frontend">
+          <span class="arch-step">01</span>
+          <strong>Interface Web</strong>
+          <small>Design · Responsive · JS</small>
+        </button>
+
+        <div class="arch-connector" aria-hidden="true">
+          <svg viewBox="0 0 64 16" fill="none"><line x1="0" y1="8" x2="64" y2="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="3" cy="8" fill="var(--gold)"><animate attributeName="cx" from="2" to="62" dur="2.2s" repeatCount="indefinite"/></circle></svg>
+        </div>
+
+        <button type="button" class="arch-node active" data-arch-tab="backend">
+          <span class="arch-step">02</span>
+          <strong>API &amp; Logique</strong>
+          <small>Python Flask · Node.js</small>
+        </button>
+
+        <div class="arch-connector" aria-hidden="true">
+          <svg viewBox="0 0 64 16" fill="none"><line x1="0" y1="8" x2="64" y2="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="3" cy="8" fill="var(--gold)"><animate attributeName="cx" from="2" to="62" dur="2.2s" begin="0.55s" repeatCount="indefinite"/></circle></svg>
+        </div>
+
+        <button type="button" class="arch-node" data-arch-tab="data">
+          <span class="arch-step">03</span>
+          <strong>Base de Données</strong>
+          <small>MySQL · SQLite ACID</small>
+        </button>
+
+        <div class="arch-connector" aria-hidden="true">
+          <svg viewBox="0 0 64 16" fill="none"><line x1="0" y1="8" x2="64" y2="8" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4"/><circle r="3" cy="8" fill="var(--emerald)"><animate attributeName="cx" from="2" to="62" dur="2.2s" begin="1.1s" repeatCount="indefinite"/></circle></svg>
+        </div>
+
+        <button type="button" class="arch-node" data-arch-tab="data">
+          <span class="arch-step">04</span>
+          <strong>Paiements &amp; Prod</strong>
+          <small>APIs · WhatsApp · VPS</small>
+        </button>
+      </div>
+    </div>
+
+    <div class="bento-split" style="margin-top:22px;">
+      <!-- Explorateur interactif de Stack -->
+      <div class="surface-card bento-box" data-reveal>
+        <div class="sliding-tabs" id="stackTabs" role="tablist">
+          <div class="sliding-indicator" id="stackIndicator"></div>
+          <button type="button" class="sliding-tab active" data-stack-tab="backend">Backend &amp; APIs</button>
+          <button type="button" class="sliding-tab" data-stack-tab="frontend">Frontend &amp; Web UI</button>
+          <button type="button" class="sliding-tab" data-stack-tab="data">Données &amp; Production</button>
+        </div>
+
+        <div id="stackDetailPanel" class="stack-detail-panel"></div>
+      </div>
+
+      <!-- Timeline interactive : Comment je travaille -->
+      <div class="surface-card bento-box" data-reveal>
+        <span class="mono" style="font-size:0.72rem; color:var(--gold); text-transform:uppercase;">Processus &amp; accompagnement</span>
+        <div class="accordion timeline-acc" id="methodAccordion">
+          <div class="acc-item open">
+            <button type="button" class="acc-trigger">
+              <span>01 · Cadrage métier &amp; devis transparent</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content" style="max-height:140px;">
+              <div class="acc-inner">
+                Un échange court sur WhatsApp ou par appel pour comprendre votre activité, prioriser les fonctionnalités utiles et définir une proposition claire avant de coder.
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>02 · Interface claire &amp; validation mobile</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content">
+              <div class="acc-inner">
+                Je conçois des interfaces web lisibles et rapides sur smartphone comme sur ordinateur, validées avec vous à chaque étape clé.
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>03 · Développement full-stack rapide</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content">
+              <div class="acc-inner">
+                Grâce à une architecture Python/Node structurée et à un workflow assisté par IA maîtrisé, je livre des applications propres, testées et évolutives dans des délais maîtrisés.
+              </div>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger">
+              <span>04 · Déploiement &amp; accompagnement</span>
+              <span class="acc-icon">+</span>
+            </button>
+            <div class="acc-content">
+              <div class="acc-inner">
+                Mise en ligne sur votre nom de domaine ou serveur, sécurisation des accès et prise en main rapide par votre équipe.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

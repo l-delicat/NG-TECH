@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+  <rect width="600" height="180" fill="#F8F8F6"/>
+  <g transform="translate(44, 34) scale(1.12)">
+  <defs>
+    <linearGradient id="ribbonGoldL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4A44C"/>
+      <stop offset="100%" stop-color="#9E6E24"/>
+    </linearGradient>
+    <linearGradient id="stemDarkL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+  </defs>
+  <!-- Pilier gauche biseauté en bas -->
+  <polygon points="10,88 10,12 31,12 31,74 18,88" fill="url(#stemDarkL)"/>
+  <!-- Pilier droit biseauté en haut (élan ascendant) -->
+  <polygon points="69,88 69,26 82,12 90,12 90,88" fill="url(#stemDarkL)"/>
+  <!-- Ruban diagonal architectural en or brossé -->
+  <polygon points="10,12 33,12 90,88 67,88" fill="url(#ribbonGoldL)"/>
+  <!-- Facette géométrique émeraude en pointe haute droite (signature tech) -->
+  <polygon points="69,12 82,12 69,26" fill="#0E7A56"/>
+</g>
+  <text x="186" y="96" font-family="Space Grotesk, Segoe UI, Arial, sans-serif" font-size="62" font-weight="700" fill="#0F172A" letter-spacing="4">NGOMA</text>
+  <line x1="188" y1="115" x2="228" y2="115" stroke="#B8863B" stroke-width="3"/>
+  <text x="242" y="121" font-family="DM Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0E7A56" letter-spacing="7">GLOBAL TECH</text>
+</svg>

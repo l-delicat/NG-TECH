@@ -1,0 +1,112 @@
+<section class="hero">
+  <div class="hero-aurora" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div>
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        <span>Disponible · {{ brand.location }}</span>
+      </div>
+
+      <h1>
+        {{ brand.founder }}
+        <span class="hero-role">{{ brand.founder_title }}.</span>
+      </h1>
+
+      <p class="dynamic-line">
+        &gt; Je construis <span id="dynamicTyping">des applications web sur mesure</span><span class="typing-caret"></span>
+      </p>
+
+      <p class="hero-lead">
+        Fondateur de <strong>{{ brand.name }}</strong>. Je conçois et déploie des applications web, plateformes SaaS, solutions fintech et boutiques en ligne taillées pour le terrain.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projets" class="btn btn-primary">Voir mes réalisations</a>
+        <a href="#simulateur" class="btn btn-gold">Définir mon projet →</a>
+        <a
+          href="https://wa.me/{{ brand.whatsapp_number }}?text=Bonjour%20Delicat%20(NGOMA%20Global%20Tech)%2C%20je%20souhaite%20discuter%20d%27un%20projet."
+          target="_blank"
+          rel="noopener"
+          class="btn btn-ghost"
+        >
+          {{ brand.whatsapp_display }}
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>Web &amp; SaaS</strong>
+          <span>Applications sur mesure</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Full-Stack Web</strong>
+          <span>Python, Node.js &amp; SQL</span>
+        </div>
+        <div class="hero-stat">
+          <strong>Dakar &amp; Libreville</strong>
+          <span>Missions locales &amp; remote</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Aperçu dynamique enrichi avec navigation flèches et badge technique live -->
+    <div class="hero-stage-box">
+      <div class="surface-card hero-stage" id="heroStageCard">
+        <div class="stage-top">
+          <span class="mono" style="font-size:0.71rem; color:var(--ink-muted);">APERÇU EN DIRECT · <span id="stageIndexLabel" style="color:var(--gold);">{{ projects[0].name | upper }}</span></span>
+          <div class="stage-controls">
+            <button id="stagePrevBtn" type="button" class="stage-nav-btn" aria-label="Projet précédent">←</button>
+            {% for p in projects %}
+            <button type="button" class="stage-dot-btn {% if loop.first %}active{% endif %}" data-stage-idx="{{ loop.index0 }}" aria-label="{{ p.name }}" title="{{ p.name }}"></button>
+            {% endfor %}
+            <button id="stageNextBtn" type="button" class="stage-nav-btn" aria-label="Projet suivant">→</button>
+          </div>
+        </div>
+
+        <div class="stage-viewport" id="stageOpenArea" data-open-project="{{ projects[0].id }}">
+          <img id="heroStageImg" src="{{ projects[0].image }}" alt="Capture {{ projects[0].name }}" fetchpriority="high" />
+          <div class="stage-floating-tag">
+            <span class="status-dot" style="width:6px;height:6px;"></span>
+            <span id="stageStackTag">{{ projects[0].stack[0] }} · {{ projects[0].stack[1] }}</span>
+          </div>
+          <div class="stage-progress-track">
+            <div id="stageProgressBar" class="stage-progress-bar"></div>
+          </div>
+        </div>
+
+        <div class="stage-footer">
+          <div>
+            <strong id="heroStageTitle">{{ projects[0].name }}</strong>
+            <span id="heroStageSub">{{ projects[0].category_label }} · {{ projects[0].location }}</span>
+          </div>
+          <button id="heroStageBtn" type="button" class="btn btn-ghost btn-sm" data-open-project="{{ projects[0].id }}">Explorer ↗</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="marquee-item">Python · Flask</span>
+    <span class="marquee-item">Node.js · Fastify 5</span>
+    <span class="marquee-item">Applications Web</span>
+    <span class="marquee-item">MySQL &amp; SQLite WAL</span>
+    <span class="marquee-item">Plateformes SaaS</span>
+    <span class="marquee-item">APIs &amp; Paiements</span>
+    <span class="marquee-item">Docker &amp; Nginx</span>
+    <span class="marquee-item">JavaScript · Tailwind</span>
+    <span class="marquee-item">Python · Flask</span>
+    <span class="marquee-item">Node.js · Fastify 5</span>
+    <span class="marquee-item">Applications Web</span>
+    <span class="marquee-item">MySQL &amp; SQLite WAL</span>
+    <span class="marquee-item">Plateformes SaaS</span>
+    <span class="marquee-item">APIs &amp; Paiements</span>
+    <span class="marquee-item">Docker &amp; Nginx</span>
+    <span class="marquee-item">JavaScript · Tailwind</span>
+  </div>
+</div>
