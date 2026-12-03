@@ -8,8 +8,6 @@ DOCS = ROOT / "docs"
 
 
 def build_static() -> None:
-    if DOCS.exists():
-        shutil.rmtree(DOCS)
     DOCS.mkdir(parents=True, exist_ok=True)
 
     app = create_app({"TESTING": True})
@@ -31,7 +29,7 @@ def build_static() -> None:
     (DOCS / "index.html").write_text(html, encoding="utf-8")
     (DOCS / "favicon.svg").write_text(favicon_svg, encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
-    shutil.copytree(ROOT / "static", DOCS / "static")
+    shutil.copytree(ROOT / "static", DOCS / "static", dirs_exist_ok=True)
     print(f"Static build generated in {DOCS}")
 
 
