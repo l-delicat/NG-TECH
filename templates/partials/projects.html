@@ -39,7 +39,9 @@
             </div>
             <div class="studio-row-meta">{{ p.category_label }} · {{ p.location }}</div>
           </div>
-          <span class="studio-row-arrow" data-open-project="{{ p.id }}" title="Ouvrir l'étude de cas" aria-hidden="true">↗</span>
+          <span class="studio-row-arrow" data-open-project="{{ p.id }}" title="Ouvrir l'étude de cas" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="8 7 17 7 17 16"/></svg>
+          </span>
         </button>
         {% endfor %}
       </div>
@@ -52,7 +54,8 @@
           </div>
           <div class="showcase-url mono" id="showcaseUrl">ng-tech.app / {{ projects[0].id }}</div>
           <button type="button" class="showcase-zoom-btn" id="showcaseZoomBtn" title="Voir en plein écran" aria-label="Voir en plein écran">
-            Plein écran ⤢
+            <span>Plein écran</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
           </button>
         </div>
 

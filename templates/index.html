@@ -15,7 +15,7 @@
 <script>
   window.REAL_PROJECTS = {{ projects | tojson }};
 </script>
-<script src="{{ url_for('static', filename='js/projects.js') }}" defer></script>
-<script src="{{ url_for('static', filename='js/navigation.js') }}" defer></script>
-<script src="{{ url_for('static', filename='js/interactions.js') }}" defer></script>
+<script src="{{ url_for('static', filename='js/projects.js') }}?v=20261203d" defer></script>
+<script src="{{ url_for('static', filename='js/navigation.js') }}?v=20261203d" defer></script>
+<script src="{{ url_for('static', filename='js/interactions.js') }}?v=20261203d" defer></script>
 {% endblock %}

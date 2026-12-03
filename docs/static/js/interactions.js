@@ -148,19 +148,21 @@
     });
   });
 
-  // Spotlight Bento GPU léger : suit le pointeur uniquement sur la carte active (rAF)
-  let spotRaf = null;
-  document.querySelectorAll(".surface-card").forEach((card) => {
-    card.addEventListener("pointermove", (e) => {
-      if (spotRaf) return;
-      spotRaf = requestAnimationFrame(() => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
-        card.style.setProperty("--my", `${e.clientY - rect.top}px`);
-        spotRaf = null;
-      });
-    }, { passive: true });
-  });
+  // Spotlight Bento GPU léger : uniquement sur appareils avec pointeur souris précis (zéro surcoût tactile)
+  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    let spotRaf = null;
+    document.querySelectorAll(".surface-card").forEach((card) => {
+      card.addEventListener("pointermove", (e) => {
+        if (spotRaf) return;
+        spotRaf = requestAnimationFrame(() => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+          card.style.setProperty("--my", `${e.clientY - rect.top}px`);
+          spotRaf = null;
+        });
+      }, { passive: true });
+    });
+  }
 
   renderStack("backend");
   window.addEventListener("load", syncStackIndicator);
