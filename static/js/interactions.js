@@ -214,13 +214,13 @@
     }
 
     if (estWaBtn) {
-      const msg = encodeURIComponent(
-        `Bonjour Delicat (NG TECH), je souhaite avoir plus d'informations pour mon projet web :\n` +
-        `- Solution envisagée : ${typeName}\n` +
-        (selectedAddons.length ? `- Modules souhaités : ${selectedAddons.join(", ")}\n` : "") +
-        `Pouvons-nous en discuter ?`
-      );
-      estWaBtn.href = `https://wa.me/${window.NGOMA_BRAND.whatsapp}?text=${msg}`;
+      const msg =
+        `Bonjour NGOMA Global Tech (M. Delicat Ngoma Lawrence),\n\n` +
+        `Je souhaite obtenir une proposition personnalisée pour le projet web suivant :\n` +
+        `• Solution envisagée : ${typeName}\n` +
+        (selectedAddons.length ? `• Modules souhaités : ${selectedAddons.join(", ")}\n` : "") +
+        `\nMerci par avance pour votre retour et vos disponibilités afin d'en échanger.\n\nCordialement.`;
+      estWaBtn.href = window.buildWhatsAppUrl(msg);
     }
   }
 
@@ -281,14 +281,16 @@
       service_type: leadServiceInput ? leadServiceInput.value : "Application Web",
       message: document.getElementById("leadMessage").value.trim(),
     };
-    const waText = encodeURIComponent(
-      `Bonjour Delicat (NG TECH), je suis ${payload.full_name}` +
-      (payload.company ? ` (${payload.company})` : "") +
-      ` · WhatsApp : ${payload.whatsapp}` +
-      `. Projet : ${payload.service_type}. ` +
-      (payload.message ? `Détails : ${payload.message}` : "")
-    );
-    const waHref = `https://wa.me/${window.NGOMA_BRAND.whatsapp}?text=${waText}`;
+    const leadMsg =
+      `Bonjour NGOMA Global Tech (M. Delicat Ngoma Lawrence),\n\n` +
+      `Je vous contacte depuis votre portfolio NG TECH au sujet d'un projet web :\n` +
+      `• Nom : ${payload.full_name}\n` +
+      (payload.company ? `• Structure / Activité : ${payload.company}\n` : "") +
+      `• WhatsApp : ${payload.whatsapp}\n` +
+      `• Type de projet : ${payload.service_type}\n` +
+      (payload.message ? `• Précisions : ${payload.message}\n` : "") +
+      `\nMerci par avance pour votre retour et vos disponibilités.\n\nCordialement.`;
+    const waHref = window.buildWhatsAppUrl(leadMsg);
     const revealSuccess = (toastText) => {
       document.getElementById("leadWaLink").href = waHref;
       document.getElementById("leadSuccess").style.display = "block";

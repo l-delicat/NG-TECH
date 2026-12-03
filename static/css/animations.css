@@ -24,11 +24,14 @@
 .aurora-orb-2 { animation: driftOrb2 20s ease-in-out infinite; }
 
 @keyframes marqueeScroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
 }
 
-.marquee-track { animation: marqueeScroll 28s linear infinite; }
+.marquee-track {
+  animation: marqueeScroll 28s linear infinite;
+  will-change: transform;
+}
 .marquee-band:hover .marquee-track { animation-play-state: paused; }
 
 @keyframes blinkCaret {
@@ -63,7 +66,7 @@
 }
 
 @media (max-width: 960px) {
-  .aurora-orb-1, .aurora-orb-2, .marquee-track { animation: none; }
+  .aurora-orb-1, .aurora-orb-2 { animation: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {

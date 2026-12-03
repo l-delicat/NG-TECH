@@ -173,10 +173,11 @@
     drawerTabBtns.forEach((b) => b.classList.toggle("active", b.dataset.drawerTab === "highlights"));
     renderDrawerList();
 
-    const waMsg = encodeURIComponent(
-      `Bonjour Delicat (NG TECH), j'ai consulté votre projet « ${p.name} » et j'aimerais échanger sur un projet similaire.`
-    );
-    document.getElementById("drawerWaBtn").href = `https://wa.me/${window.NGOMA_BRAND.whatsapp}?text=${waMsg}`;
+    const waMsg =
+      `Bonjour NGOMA Global Tech (M. Delicat Ngoma Lawrence),\n\n` +
+      `J'ai découvert votre réalisation « ${p.name} » sur votre portfolio NG TECH et je souhaite échanger avec vous concernant un projet similaire.\n\n` +
+      `Pourriez-vous m'indiquer vos disponibilités pour en discuter ?\n\nCordialement.`;
+    document.getElementById("drawerWaBtn").href = window.buildWhatsAppUrl(waMsg);
 
     drawer.classList.add("open");
     document.body.style.overflow = "hidden";

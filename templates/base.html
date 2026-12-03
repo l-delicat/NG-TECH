@@ -16,10 +16,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
   <!-- CSS modulaires répartis par responsabilité -->
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=20261203d" />
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/layout.css') }}?v=20261203d" />
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}?v=20261203d" />
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}?v=20261203d" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}?v=20261203e" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/layout.css') }}?v=20261203e" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/components.css') }}?v=20261203e" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/animations.css') }}?v=20261203e" />
   <script>
     (function () {
       const saved = localStorage.getItem("ngoma_theme");
@@ -68,6 +68,9 @@
       clearTimeout(window.__toastTimer);
       window.__toastTimer = setTimeout(() => el.classList.remove("show"), 2800);
     };
+    window.buildWhatsAppUrl = function (message) {
+      return `https://wa.me/${window.NGOMA_BRAND.whatsapp}?text=${encodeURIComponent(message)}`;
+    };
     window.syncSlidingIndicator = function (wrapEl, indicatorEl) {
       if (!wrapEl || !indicatorEl) return;
       const update = () => {
@@ -84,7 +87,7 @@
       }
     };
   </script>
-  <script src="{{ url_for('static', filename='js/starfield.js') }}?v=20261203d" defer></script>
+  <script src="{{ url_for('static', filename='js/starfield.js') }}?v=20261203e" defer></script>
   {% block scripts %}{% endblock %}
 </body>
 </html>
