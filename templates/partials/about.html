@@ -26,21 +26,8 @@
         </div>
       </article>
 
-      <!-- Colonne droite : Photo authentique + Repères synthétiques -->
+      <!-- Colonne droite : Repères synthétiques & Engagements -->
       <div class="about-aside-col" data-reveal>
-        <figure class="surface-card about-photo-card">
-          <img
-            src="{{ url_for('static', filename='images/delicat_thinkpad.webp') }}"
-            alt="{{ brand.founder }} — {{ brand.founder_title }}"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption class="about-photo-caption">
-            <span class="status-dot" style="width:7px;height:7px;"></span>
-            <span>{{ brand.founder }} · NG TECH</span>
-          </figcaption>
-        </figure>
-
         <aside class="surface-card about-facts">
           <div class="fact-row">
             <small>Rôle</small>
@@ -62,6 +49,16 @@
             <small>Contact direct</small>
             <strong>{{ brand.whatsapp_display }}</strong>
           </div>
+        </aside>
+
+        <aside class="surface-card about-commitments">
+          <span class="mono" style="font-size:0.7rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.12em;">Engagements NG TECH</span>
+          <ul class="est-includes" style="margin-top:12px;">
+            <li>Échange clair sur votre besoin métier</li>
+            <li>Design fluide sur ordinateur &amp; smartphone</li>
+            <li>Mise en ligne, domaine &amp; suivi complet</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold btn-sm" style="margin-top:16px; width:100%;">Discuter de votre projet →</a>
         </aside>
       </div>
     </div>

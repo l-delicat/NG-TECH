@@ -53,39 +53,25 @@
       </div>
     </div>
 
-    <!-- Aperçu dynamique enrichi avec navigation flèches et badge technique live -->
-    <div class="hero-stage-box">
-      <div class="surface-card hero-stage" id="heroStageCard">
-        <div class="stage-top">
-          <span class="mono" style="font-size:0.71rem; color:var(--ink-muted);">APERÇU EN DIRECT · <span id="stageIndexLabel" style="color:var(--gold);">{{ projects[0].name | upper }}</span></span>
-          <div class="stage-controls">
-            <button id="stagePrevBtn" type="button" class="stage-nav-btn" aria-label="Projet précédent">←</button>
-            {% for p in projects %}
-            <button type="button" class="stage-dot-btn {% if loop.first %}active{% endif %}" data-stage-idx="{{ loop.index0 }}" aria-label="{{ p.name }}" title="{{ p.name }}"></button>
-            {% endfor %}
-            <button id="stageNextBtn" type="button" class="stage-nav-btn" aria-label="Projet suivant">→</button>
-          </div>
+    <!-- Photo authentique du fondateur en haut à droite (et en tête sur mobile) -->
+    <div class="hero-portrait-box">
+      <figure class="surface-card hero-portrait-card">
+        <div class="hero-portrait-frame">
+          <img
+            src="{{ url_for('static', filename='images/delicat_thinkpad.webp') }}"
+            alt="{{ brand.founder }} — {{ brand.founder_title }}"
+            fetchpriority="high"
+            decoding="async"
+          />
         </div>
-
-        <div class="stage-viewport" id="stageOpenArea" data-open-project="{{ projects[0].id }}">
-          <img id="heroStageImg" src="{{ projects[0].image }}" alt="Capture {{ projects[0].name }}" fetchpriority="high" />
-          <div class="stage-floating-tag">
-            <span class="status-dot" style="width:6px;height:6px;"></span>
-            <span id="stageStackTag">{{ projects[0].stack[0] }} · {{ projects[0].stack[1] }}</span>
-          </div>
-          <div class="stage-progress-track">
-            <div id="stageProgressBar" class="stage-progress-bar"></div>
-          </div>
-        </div>
-
-        <div class="stage-footer">
+        <figcaption class="hero-portrait-meta">
           <div>
-            <strong id="heroStageTitle">{{ projects[0].name }}</strong>
-            <span id="heroStageSub">{{ projects[0].category_label }} · {{ projects[0].location }}</span>
+            <strong>{{ brand.founder }}</strong>
+            <span>{{ brand.founder_title }}</span>
           </div>
-          <button id="heroStageBtn" type="button" class="btn btn-ghost btn-sm" data-open-project="{{ projects[0].id }}">Explorer ↗</button>
-        </div>
-      </div>
+          <span class="hero-portrait-pill mono"><i class="status-dot" style="width:7px;height:7px;"></i>NG TECH</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>

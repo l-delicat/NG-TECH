@@ -268,6 +268,86 @@
   border-color: var(--gold-border);
 }
 
+/* Photo authentique du fondateur en Hero (droite sur PC, tout en haut sur mobile) */
+.hero-portrait-box {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+}
+
+.hero-portrait-card {
+  margin: 0;
+  padding: 12px;
+  border-color: var(--gold-border);
+  box-shadow: var(--shadow-lg), 0 0 46px -18px rgba(239, 68, 68, 0.36);
+  display: grid;
+  gap: 12px;
+  max-width: 455px;
+  margin-left: auto;
+}
+
+.hero-portrait-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #090b12;
+}
+
+.hero-portrait-frame img {
+  width: 100%;
+  aspect-ratio: 638 / 650;
+  object-fit: cover;
+  object-position: center bottom;
+  display: block;
+  filter: contrast(1.04) brightness(0.95);
+}
+
+.hero-portrait-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-left: 3.5px solid var(--gold);
+}
+
+.hero-portrait-meta strong {
+  display: block;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.04rem;
+  color: var(--ink);
+  line-height: 1.18;
+}
+
+.hero-portrait-meta > div > span {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--gold);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.hero-portrait-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--emerald-soft);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: var(--emerald);
+}
+
+.about-commitments {
+  padding: 20px 22px;
+}
+
 /* Enriched Hero Stage with Floating Dynamic Telemetry Chips */
 .hero-stage-box {
   position: relative;
@@ -1435,6 +1515,7 @@
 }
 
 @media (max-width: 960px) {
+  .hero-portrait-card { max-width: 420px; margin: 0 auto; }
   .arch-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .arch-connector { display: none; }
 }
@@ -1459,6 +1540,10 @@
   .hero-actions { gap: 8px; }
   .hero-actions .btn { flex: 1 1 auto; padding: 10px 14px; font-size: 0.84rem; white-space: normal; }
   .hero-stats { gap: 16px 22px; }
+  .hero-portrait-card { padding: 9px; gap: 9px; }
+  .hero-portrait-meta { padding: 9px 11px; }
+  .hero-portrait-meta strong { font-size: 0.96rem; }
+  .hero-portrait-meta > div > span { font-size: 0.72rem; }
   .hero-stage { padding: 12px; }
   .stage-footer { flex-wrap: wrap; }
 

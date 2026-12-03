@@ -350,7 +350,11 @@ main,
   }
 
   .hero-grid {
-    gap: 28px;
+    gap: 24px;
+  }
+
+  .hero-portrait-box {
+    order: -1;
   }
 
   .nav-links {

@@ -173,47 +173,25 @@
       </div>
     </div>
 
-    <!-- Aperçu dynamique enrichi avec navigation flèches et badge technique live -->
-    <div class="hero-stage-box">
-      <div class="surface-card hero-stage" id="heroStageCard">
-        <div class="stage-top">
-          <span class="mono" style="font-size:0.71rem; color:var(--ink-muted);">APERÇU EN DIRECT · <span id="stageIndexLabel" style="color:var(--gold);">DELIPAY</span></span>
-          <div class="stage-controls">
-            <button id="stagePrevBtn" type="button" class="stage-nav-btn" aria-label="Projet précédent">←</button>
-            
-            <button type="button" class="stage-dot-btn active" data-stage-idx="0" aria-label="DeliPay" title="DeliPay"></button>
-            
-            <button type="button" class="stage-dot-btn " data-stage-idx="1" aria-label="NG Shop" title="NG Shop"></button>
-            
-            <button type="button" class="stage-dot-btn " data-stage-idx="2" aria-label="NG-Stream" title="NG-Stream"></button>
-            
-            <button type="button" class="stage-dot-btn " data-stage-idx="3" aria-label="NG-Jobs" title="NG-Jobs"></button>
-            
-            <button type="button" class="stage-dot-btn " data-stage-idx="4" aria-label="Dakar Shop" title="Dakar Shop"></button>
-            
-            <button id="stageNextBtn" type="button" class="stage-nav-btn" aria-label="Projet suivant">→</button>
-          </div>
+    <!-- Photo authentique du fondateur en haut à droite (et en tête sur mobile) -->
+    <div class="hero-portrait-box">
+      <figure class="surface-card hero-portrait-card">
+        <div class="hero-portrait-frame">
+          <img
+            src="./static/images/delicat_thinkpad.webp"
+            alt="Delicat Ngoma Lawrence — AI-Assisted Full Stack Developer"
+            fetchpriority="high"
+            decoding="async"
+          />
         </div>
-
-        <div class="stage-viewport" id="stageOpenArea" data-open-project="delipay">
-          <img id="heroStageImg" src="./static/images/projects/delipay_home.webp" alt="Capture DeliPay" fetchpriority="high" />
-          <div class="stage-floating-tag">
-            <span class="status-dot" style="width:6px;height:6px;"></span>
-            <span id="stageStackTag">Node.js / Fastify 5 · SQLite WAL</span>
-          </div>
-          <div class="stage-progress-track">
-            <div id="stageProgressBar" class="stage-progress-bar"></div>
-          </div>
-        </div>
-
-        <div class="stage-footer">
+        <figcaption class="hero-portrait-meta">
           <div>
-            <strong id="heroStageTitle">DeliPay</strong>
-            <span id="heroStageSub">Fintech · Plateforme Web &amp; API · Gabon · Afrique</span>
+            <strong>Delicat Ngoma Lawrence</strong>
+            <span>AI-Assisted Full Stack Developer</span>
           </div>
-          <button id="heroStageBtn" type="button" class="btn btn-ghost btn-sm" data-open-project="delipay">Explorer ↗</button>
-        </div>
-      </div>
+          <span class="hero-portrait-pill mono"><i class="status-dot" style="width:7px;height:7px;"></i>NG TECH</span>
+        </figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -434,21 +412,8 @@
         </div>
       </article>
 
-      <!-- Colonne droite : Photo authentique + Repères synthétiques -->
+      <!-- Colonne droite : Repères synthétiques & Engagements -->
       <div class="about-aside-col" data-reveal>
-        <figure class="surface-card about-photo-card">
-          <img
-            src="./static/images/delicat_thinkpad.webp"
-            alt="Delicat Ngoma Lawrence — AI-Assisted Full Stack Developer"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption class="about-photo-caption">
-            <span class="status-dot" style="width:7px;height:7px;"></span>
-            <span>Delicat Ngoma Lawrence · NG TECH</span>
-          </figcaption>
-        </figure>
-
         <aside class="surface-card about-facts">
           <div class="fact-row">
             <small>Rôle</small>
@@ -470,6 +435,16 @@
             <small>Contact direct</small>
             <strong>+221 77 464 40 88</strong>
           </div>
+        </aside>
+
+        <aside class="surface-card about-commitments">
+          <span class="mono" style="font-size:0.7rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.12em;">Engagements NG TECH</span>
+          <ul class="est-includes" style="margin-top:12px;">
+            <li>Échange clair sur votre besoin métier</li>
+            <li>Design fluide sur ordinateur &amp; smartphone</li>
+            <li>Mise en ligne, domaine &amp; suivi complet</li>
+          </ul>
+          <a href="#contact" class="btn btn-gold btn-sm" style="margin-top:16px; width:100%;">Discuter de votre projet →</a>
         </aside>
       </div>
     </div>
