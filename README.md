@@ -2,8 +2,9 @@
 
 Portfolio web modulaire de **Delicat Ngoma Lawrence** (*AI-Assisted Full Stack Developer*), propulsé par **Python (Flask)** en local/serveur et exporté en version statique prête pour **GitHub Pages** (`docs/`).
 
-- **Dépôt GitHub** : `https://github.com/l-delicat/NG-TECH`
-- **Lien en ligne (GitHub Pages)** : `https://l-delicat.github.io/NG-TECH/`
+- **Site en ligne (Vercel — principal)** : `https://ng-tech.vercel.app`
+- **Dépôt GitHub (`NG-TECH`)** : `https://github.com/l-delicat/NG-TECH`
+- **Miroir GitHub Pages** : `https://l-delicat.github.io/NG-TECH/`
 
 ## Structure du projet
 

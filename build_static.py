@@ -16,10 +16,10 @@ def build_static() -> None:
     html = client.get("/").data.decode("utf-8")
     favicon_svg = client.get("/favicon.svg").data.decode("utf-8")
 
-    # Réécriture propre des chemins absolus Flask pour fonctionnement sous /NG-TECH/
+    # Réécriture propre des chemins absolus Flask pour fonctionnement sous /NG-TECH/ et ng-tech.vercel.app
     html = (
         html.replace('href="/favicon.svg"', 'href="./favicon.svg"')
-        .replace('content="/static/', 'content="https://l-delicat.github.io/NG-TECH/static/')
+        .replace('content="/static/', 'content="https://ng-tech.vercel.app/static/')
         .replace('href="/static/', 'href="./static/')
         .replace('src="/static/', 'src="./static/')
         .replace('"/static/', '"./static/')
