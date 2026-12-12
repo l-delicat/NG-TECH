@@ -31,7 +31,11 @@
     const applyContent = () => {
       scImg.src = gallery[0].src;
       scImg.alt = `${p.name} — ${gallery[0].label}`;
-      if (scUrl) scUrl.textContent = `ng-tech.app / ${p.id}`;
+      if (scUrl) {
+        scUrl.textContent = p.live_url
+          ? p.live_url.replace(/^https?:\/\//, "").replace(/\/$/, "")
+          : `ng-tech.app / ${p.id}`;
+      }
       if (scKicker) scKicker.textContent = `${p.category_label} · ${p.location}`;
       if (scTitle) scTitle.textContent = p.name;
       if (scDesc) scDesc.textContent = p.short_desc;
@@ -178,6 +182,16 @@
       `J'ai découvert votre réalisation « ${p.name} » sur votre portfolio NG TECH et je souhaite échanger avec vous concernant un projet similaire.\n\n` +
       `Pourriez-vous m'indiquer vos disponibilités pour en discuter ?\n\nCordialement.`;
     document.getElementById("drawerWaBtn").href = window.buildWhatsAppUrl(waMsg);
+
+    const liveBtn = document.getElementById("drawerLiveBtn");
+    if (liveBtn) {
+      if (p.live_url) {
+        liveBtn.href = p.live_url;
+        liveBtn.style.display = "inline-flex";
+      } else {
+        liveBtn.style.display = "none";
+      }
+    }
 
     drawer.classList.add("open");
     document.body.style.overflow = "hidden";

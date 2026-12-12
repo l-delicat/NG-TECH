@@ -54,7 +54,7 @@
           </div>
           <div class="showcase-url mono">
             <span class="status-dot" style="width:6px;height:6px;flex-shrink:0;" aria-hidden="true"></span>
-            <span id="showcaseUrl">ng-tech.app / {{ projects[0].id }}</span>
+            <span id="showcaseUrl">{{ projects[0].live_url | replace('https://', '') | replace('http://', '') if projects[0].live_url else 'ng-tech.app / ' ~ projects[0].id }}</span>
           </div>
           <button type="button" class="showcase-zoom-btn" id="showcaseZoomBtn" title="Voir en plein écran" aria-label="Voir en plein écran">
             <span>Plein écran</span>
